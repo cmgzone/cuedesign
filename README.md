@@ -19,6 +19,10 @@
 
 <p align="center"><a href="https://cuedesign.space"><img src="./assets/preview.jpg" alt="A grid of Cue components" width="960" /></a></p>
 
+<p align="center">These 75 are free, forever. They're my contribution for everyone who can't afford premium resources but still deserves quality.</p>
+
+<p align="center"><b>Building something bigger? <a href="https://cuedesign.space">See 400+ pro components on cuedesign.space →</a></b></p>
+
 ## Why Cue
 
 - **One file each.** Copy a `.tsx` file into your project and it works. No design system to install.
@@ -241,10 +245,14 @@ By category, newest first.
 |---|---|---|
 | <img src="components/gooey-liquid-feedback-drop/preview.jpg" width="200" /> | **[Gooey Liquid Feedback Drop](components/gooey-liquid-feedback-drop)**<br>A scroll-triggered liquid blob simulated with a custom RAF physics engine and SVG gooey filter that bounces, morphs into a dark feedback modal, and rockets away on submit. | JavaScript, SVG, CSS, requestAnimationFrame |
 
+## Need more?
+
+You've seen the 75 free ones. There are 400+ pro components at cuedesign.space, each with live previews, full code and the AI prompt. Going Pro also keeps the free ones coming every week.
+
+**[Browse all 400+ →](https://cuedesign.space)**
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
 Demo photos in the components link to third-party images and are there for the demo only. They are not covered by the license; replace them with your own.
-
-More components, including Cue+ ones, are at [cuedesign.space](https://cuedesign.space).
