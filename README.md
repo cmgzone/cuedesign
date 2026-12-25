@@ -42,48 +42,65 @@ export default function Page() {
 
 Prefer to build it yourself? Paste the folder's `PROMPT.md` into your AI coding agent.
 
+## New
+
+The latest free components, newest first.
+
+| Preview | Component | Added |
+|---|---|---|
+| <img src="components/agentfleet-branch-tree/preview.jpg" width="240" /> | **[AgentFleet Branch Tree](components/agentfleet-branch-tree)**<br>A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation. | 2026-12-25 |
+| <img src="components/team-sprint-progress-graph/preview.jpg" width="240" /> | **[Team Sprint Progress Graph](components/team-sprint-progress-graph)**<br>A card showing per-person sprint progress lines with avatar endpoints, task lists, and add/toggle task controls in light or dark mode. | 2026-12-25 |
+| <img src="components/ai-email-edit-review/preview.jpg" width="240" /> | **[AI Email Edit Review](components/ai-email-edit-review)**<br>An email draft window where AI-suggested phrase edits can be accepted or rejected inline with animated diffs and undo. | 2026-12-24 |
+| <img src="components/bell-notification-panel/preview.jpg" width="240" /> | **[Bell Notification Panel](components/bell-notification-panel)**<br>A header bell with a sliding-tab panel for approving, declining, replying to, or opening notifications inline. | 2026-12-24 |
+| <img src="components/phone-shaped-magazine-reader/preview.jpg" width="240" /> | **[Phone-Shaped Magazine Reader](components/phone-shaped-magazine-reader)**<br>A phone-sized scrollable reading experience with cover, article view, parallax photos and a pull-to-reveal next-article transition. | 2026-12-24 |
+| <img src="components/setupzoom-onboarding-flow/preview.jpg" width="240" /> | **[SetupZoom Onboarding Flow](components/setupzoom-onboarding-flow)**<br>A multi-step onboarding card that visually zooms into a live inbox mockup to preview each setup answer, with light and dark themes. | 2026-12-23 |
+| <img src="components/expressive-mail-empty-states/preview.jpg" width="240" /> | **[Expressive Mail Empty States](components/expressive-mail-empty-states)**<br>A mail app's empty and full folder screens come alive with an animated envelope, storage meter, and blur transitions between states. | 2026-12-23 |
+| <img src="components/expandable-product-grid/preview.jpg" width="240" /> | **[Expandable Product Grid](components/expandable-product-grid)**<br>A calm, filterable product grid where the selected card expands in place to reveal details, with light and dark theme support. | 2026-12-22 |
+
 ## Components
+
+By category, newest first.
 
 ### 3D & WebGL
 
 | Preview | Component | Stack |
 |---|---|---|
-| <img src="components/3d-book-carousel-reading-mode/preview.jpg" width="200" /> | **[3D Book Carousel Reading Mode](components/3d-book-carousel-reading-mode)**<br>A perspective-driven CSS 3D shelf of books that morphs spines into covers as you scroll, opening into a two-phase rise-and-swing reading spread. | React, CSS |
-| <img src="components/3d-envelope-stamp-collector/preview.jpg" width="200" /> | **[3D Envelope Stamp Collector](components/3d-envelope-stamp-collector)**<br>Two tilted envelopes with opening doors, physics-arc stamp card flight, swap mechanics, and per-envelope color and texture controls. | React, TypeScript |
 | <img src="components/cloth-card/preview.jpg" width="200" /> | **[Cloth Card](components/cloth-card)**<br>Description: This is a picture printed on a piece of woven cloth that hangs from two pins. It runs a real cloth simulation:  The cloth sags between the pins and sways in a soft wind. It ripples when the mouse sweeps across it. You can grab it and drag to stretch it. Tap it and the pins let go. The cloth falls away and the next picture drops in on new pins.  The fabric has a fine plain weave and a soft sheen that catches the light on the folds. |  |
-| <img src="components/fisheye-chromatic-card-grid/preview.jpg" width="200" /> | **[Fisheye Chromatic Card Grid](components/fisheye-chromatic-card-grid)**<br>An infinitely wrapping draggable 5×5 grid of image cards rendered in Three.js with a custom shader that bulges edges and splits RGB channels. | Three.js, WebGL, GLSL |
+| <img src="components/portal-card-flythrough/preview.jpg" width="200" /> | **[Portal Card Flythrough](components/portal-card-flythrough)**<br>A glass card revealing a layered 3D dusk world that turns toward the cursor and flies through on click into an immersive look-around scene. | React, TypeScript, Three.js |
 | <img src="components/glassbutterfly-interactive-sculpture/preview.jpg" width="200" /> | **[GlassButterfly Interactive Sculpture](components/glassbutterfly-interactive-sculpture)**<br>A physically-rendered 3D glass butterfly with flapping wings that floats, turns, and reacts to mouse or touch input. | React, TypeScript, Three.js |
-| <img src="components/helix-ribbon-portfolio-scroll/preview.jpg" width="200" /> | **[Helix Ribbon Portfolio Scroll](components/helix-ribbon-portfolio-scroll)**<br>A looping 3D ribbon of poster cards threads through giant background typography, flowing on scroll or drag with a toggle to double-roller mode. | React, TypeScript, Three.js |
 | <img src="components/interactive-card-sphere/preview.jpg" width="200" /> | **[Interactive Card Sphere](components/interactive-card-sphere)**<br>A draggable, flickable sphere of flat SVG/HTML cards that coasts to a stop with one hero card centered, no photos or gradients. | React, TypeScript |
 | <img src="components/nomad-studio-cinematic-intro/preview.jpg" width="200" /> | **[Nomad Studio Cinematic Intro](components/nomad-studio-cinematic-intro)**<br>A three-stage cinematic intro—hand-drawn mark, draggable 3D iPod, and 3D camera handoff—dissolving into an infinite draggable grid of looping film tiles. | React, TypeScript, Three.js |
+| <img src="components/3d-book-carousel-reading-mode/preview.jpg" width="200" /> | **[3D Book Carousel Reading Mode](components/3d-book-carousel-reading-mode)**<br>A perspective-driven CSS 3D shelf of books that morphs spines into covers as you scroll, opening into a two-phase rise-and-swing reading spread. | React, CSS |
+| <img src="components/fisheye-chromatic-card-grid/preview.jpg" width="200" /> | **[Fisheye Chromatic Card Grid](components/fisheye-chromatic-card-grid)**<br>An infinitely wrapping draggable 5×5 grid of image cards rendered in Three.js with a custom shader that bulges edges and splits RGB channels. | Three.js, WebGL, GLSL |
+| <img src="components/3d-envelope-stamp-collector/preview.jpg" width="200" /> | **[3D Envelope Stamp Collector](components/3d-envelope-stamp-collector)**<br>Two tilted envelopes with opening doors, physics-arc stamp card flight, swap mechanics, and per-envelope color and texture controls. | React, TypeScript |
+| <img src="components/helix-ribbon-portfolio-scroll/preview.jpg" width="200" /> | **[Helix Ribbon Portfolio Scroll](components/helix-ribbon-portfolio-scroll)**<br>A looping 3D ribbon of poster cards threads through giant background typography, flowing on scroll or drag with a toggle to double-roller mode. | React, TypeScript, Three.js |
 | <img src="components/paper-fold-showcase/preview.jpg" width="200" /> | **[Paper Fold Showcase](components/paper-fold-showcase)**<br>A single-poster editorial gallery where clicking triggers a diagonal cloth-physics paper fold rendered via custom shader, revealing the next chapter. | React, TypeScript, Three.js |
-| <img src="components/portal-card-flythrough/preview.jpg" width="200" /> | **[Portal Card Flythrough](components/portal-card-flythrough)**<br>A glass card revealing a layered 3D dusk world that turns toward the cursor and flies through on click into an immersive look-around scene. | React, TypeScript, Three.js |
 
 ### Landing Sections
 
 | Preview | Component | Stack |
 |---|---|---|
 | <img src="components/faq-card-with-contact/preview.jpg" width="200" /> | **[FAQ Card With Contact](components/faq-card-with-contact)**<br>A white FAQ card pairing a heading and blue contact button with numbered questions that expand into smoothly animated answers. | React, TypeScript |
-| <img src="components/flex-grow-benefits-reveal/preview.jpg" width="200" /> | **[Flex-Grow Benefits Reveal](components/flex-grow-benefits-reveal)**<br>A four-card benefits row where hovering expands a card via flex-grow and cross-fades from a mosaic closed state to a detailed opened pane. | React, Tailwind CSS, CSS |
-| <img src="components/morphing-blob-testimonial-cards/preview.jpg" width="200" /> | **[Morphing Blob Testimonial Cards](components/morphing-blob-testimonial-cards)**<br>A horizontal testimonial card row where each card reveals an organic, breathing gradient blob on hover, with live color-theme and light/dark toggles. | React, TypeScript |
 | <img src="components/motionflow-feature-grid-showcase/preview.jpg" width="200" /> | **[MotionFlow Feature Grid Showcase](components/motionflow-feature-grid-showcase)**<br>A three-card feature grid with masked split-line headline reveal, staggered fade-ups, and live animated UI mockups per card. | CSS, JavaScript |
-| <img src="components/split-panel-image-synced-faq-features/preview.jpg" width="200" /> | **[Split Panel Image-Synced FAQ/Features](components/split-panel-image-synced-faq-features)**<br>A two-panel FAQ accordion where opening a question cross-fades a de-blurring poster-style image on the right using pure CSS grid-row transitions. | HTML, CSS, JavaScript |
 | <img src="components/stacker-style-bento-grid/preview.jpg" width="200" /> | **[Stacker Style Bento Grid](components/stacker-style-bento-grid)**<br>A white-page features section with a masked headline reveal and a 3/2/2/3 bento grid of animated flowchart, profile, and network cards. | GSAP, ScrollTrigger, Tailwind CSS |
-| <img src="components/sticker-collage-peel-footer/preview.jpg" width="200" /> | **[Sticker Collage Peel Footer](components/sticker-collage-peel-footer)**<br>A fixed blue footer with hand-drawn CSS stickers and a giant springy letter-pop wordmark is revealed as the main content peels upward on scroll. | HTML, CSS, JavaScript, React |
+| <img src="components/split-panel-image-synced-faq-features/preview.jpg" width="200" /> | **[Split Panel Image-Synced FAQ/Features](components/split-panel-image-synced-faq-features)**<br>A two-panel FAQ accordion where opening a question cross-fades a de-blurring poster-style image on the right using pure CSS grid-row transitions. | HTML, CSS, JavaScript |
+| <img src="components/flex-grow-benefits-reveal/preview.jpg" width="200" /> | **[Flex-Grow Benefits Reveal](components/flex-grow-benefits-reveal)**<br>A four-card benefits row where hovering expands a card via flex-grow and cross-fades from a mosaic closed state to a detailed opened pane. | React, Tailwind CSS, CSS |
 | <img src="components/sticky-cascade-services-timeline/preview.jpg" width="200" /> | **[Sticky Cascade Services & Timeline](components/sticky-cascade-services-timeline)**<br>A sticky-cascade services deck with file-folder tab cards paired with a blur-reveal about section and scroll-drawn timeline. | React, Framer Motion, Tailwind CSS, Next.js |
+| <img src="components/sticker-collage-peel-footer/preview.jpg" width="200" /> | **[Sticker Collage Peel Footer](components/sticker-collage-peel-footer)**<br>A fixed blue footer with hand-drawn CSS stickers and a giant springy letter-pop wordmark is revealed as the main content peels upward on scroll. | HTML, CSS, JavaScript, React |
+| <img src="components/morphing-blob-testimonial-cards/preview.jpg" width="200" /> | **[Morphing Blob Testimonial Cards](components/morphing-blob-testimonial-cards)**<br>A horizontal testimonial card row where each card reveals an organic, breathing gradient blob on hover, with live color-theme and light/dark toggles. | React, TypeScript |
 
 ### Navigation
 
 | Preview | Component | Stack |
 |---|---|---|
-| <img src="components/ascii-wordmark-footer-ripple/preview.jpg" width="200" /> | **[Ascii Wordmark Footer Ripple](components/ascii-wordmark-footer-ripple)**<br>A footer with a full-width ASCII wordmark that scrambles on hover and ripples a blue theme-switch wave through its characters. | React, Canvas |
-| <img src="components/expanding-pill-navbar-system/preview.jpg" width="200" /> | **[Expanding Pill Navbar System](components/expanding-pill-navbar-system)**<br>A top-center capsule navbar that expands into a menu panel with theme switching, a live clock, and a background demo toggle. | React, TypeScript |
-| <img src="components/gradient-ring-profile-dropdown/preview.jpg" width="200" /> | **[Gradient-Ring Profile Dropdown](components/gradient-ring-profile-dropdown)**<br>A hover-triggered profile dropdown with a gradient-ring avatar, staggered menu item slide-ins, a PRO badge, and a springy dark-mode toggle. | React, TypeScript |
-| <img src="components/layer-context-menu-preview/preview.jpg" width="200" /> | **[Layer Context Menu Preview](components/layer-context-menu-preview)**<br>A dark right-click layer menu with animated tabs, sliding row highlight, and a live looping preview card for each action. | React, TypeScript, CSS |
-| <img src="components/magnetic-pill-tab-bar/preview.jpg" width="200" /> | **[Magnetic Pill Tab Bar](components/magnetic-pill-tab-bar)**<br>A tab bar where a soft pill glides magnetically to the hovered item with springy edges and a short click sound. | React, TypeScript, Web Audio API |
-| <img src="components/scrollspy-line-navigation/preview.jpg" width="200" /> | **[Scrollspy Line Navigation](components/scrollspy-line-navigation)**<br>A fixed left-side nav of expanding line indicators that track scroll position and trigger custom eased smooth-scrolling to blog sections. | React, TypeScript |
 | <img src="components/shopmenu-header-with-cart/preview.jpg" width="200" /> | **[ShopMenu Header With Cart](components/shopmenu-header-with-cart)**<br>A 42px shop navbar with three menu styles, an animated add-to-cart flight, and a full checkout flow in light and dark themes. | React, TypeScript |
+| <img src="components/magnetic-pill-tab-bar/preview.jpg" width="200" /> | **[Magnetic Pill Tab Bar](components/magnetic-pill-tab-bar)**<br>A tab bar where a soft pill glides magnetically to the hovered item with springy edges and a short click sound. | React, TypeScript, Web Audio API |
+| <img src="components/ascii-wordmark-footer-ripple/preview.jpg" width="200" /> | **[Ascii Wordmark Footer Ripple](components/ascii-wordmark-footer-ripple)**<br>A footer with a full-width ASCII wordmark that scrambles on hover and ripples a blue theme-switch wave through its characters. | React, Canvas |
+| <img src="components/layer-context-menu-preview/preview.jpg" width="200" /> | **[Layer Context Menu Preview](components/layer-context-menu-preview)**<br>A dark right-click layer menu with animated tabs, sliding row highlight, and a live looping preview card for each action. | React, TypeScript, CSS |
 | <img src="components/upward-profile-menu/preview.jpg" width="200" /> | **[Upward Profile Menu](components/upward-profile-menu)**<br>An account card in a sidebar that expands upward into a grouped menu with a sliding hover highlight and a light/dark/system theme switch. | React |
+| <img src="components/scrollspy-line-navigation/preview.jpg" width="200" /> | **[Scrollspy Line Navigation](components/scrollspy-line-navigation)**<br>A fixed left-side nav of expanding line indicators that track scroll position and trigger custom eased smooth-scrolling to blog sections. | React, TypeScript |
+| <img src="components/gradient-ring-profile-dropdown/preview.jpg" width="200" /> | **[Gradient-Ring Profile Dropdown](components/gradient-ring-profile-dropdown)**<br>A hover-triggered profile dropdown with a gradient-ring avatar, staggered menu item slide-ins, a PRO badge, and a springy dark-mode toggle. | React, TypeScript |
+| <img src="components/expanding-pill-navbar-system/preview.jpg" width="200" /> | **[Expanding Pill Navbar System](components/expanding-pill-navbar-system)**<br>A top-center capsule navbar that expands into a menu panel with theme switching, a live clock, and a background demo toggle. | React, TypeScript |
 
 ### AI & Agents
 
@@ -92,64 +109,64 @@ Prefer to build it yourself? Paste the folder's `PROMPT.md` into your AI coding 
 | <img src="components/agentfleet-branch-tree/preview.jpg" width="200" /> | **[AgentFleet Branch Tree](components/agentfleet-branch-tree)**<br>A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation. | React, TypeScript |
 | <img src="components/ai-email-edit-review/preview.jpg" width="200" /> | **[AI Email Edit Review](components/ai-email-edit-review)**<br>An email draft window where AI-suggested phrase edits can be accepted or rejected inline with animated diffs and undo. | React, TypeScript |
 | <img src="components/cloud-voice-orb/preview.jpg" width="200" /> | **[Cloud Voice Orb](components/cloud-voice-orb)**<br>A talk-to-AI voice card with a soft blue orb that has white clouds slowly flowing inside it. Tap Talk and it splits into Mute, Pause and End. The orb swells with your voice while listening, swirls while thinking and turns lavender while speaking. You can drive the state and loudness from your app. | React, TypeScript, WebGL2 |
-| <img src="components/dynamic-notch-activity-indicator/preview.jpg" width="200" /> | **[Dynamic Notch Activity Indicator](components/dynamic-notch-activity-indicator)**<br>A macOS-style notch that morphs width and accent color to visualize live agent states like reading, writing, and running commands. | React, CSS |
-| <img src="components/minimal-ai-dev-workspace/preview.jpg" width="200" /> | **[Minimal AI Dev Workspace](components/minimal-ai-dev-workspace)**<br>A clean, off-white developer copilot workspace with sidebar navigation, chat history, and a code-aware chat input box. | HTML, CSS, JavaScript |
 | <img src="components/thinking-bot/preview.jpg" width="200" /> | **[Thinking Bot](components/thinking-bot)**<br>An AI "working…" indicator with a tiny bot hiding in it. Three dots pulse next to a label like "Thinking", with a darker band gliding through its letters. When the agent moves to its next step, the label rolls to the new word (Reading, Searching, Writing) and a small bot pops out of the middle dot to act it out:  Thinking: a light bulb pops on above its head. Reading: it puts on round glasses. Searching: it holds up a magnifier. Writing: it wears a tilted scholar cap.  Then it hops back into the dot. Hover the dots and it peeks out with a random face: wink, happy, squint or surprised. You can drive it from your agent's real steps. |  |
+| <img src="components/minimal-ai-dev-workspace/preview.jpg" width="200" /> | **[Minimal AI Dev Workspace](components/minimal-ai-dev-workspace)**<br>A clean, off-white developer copilot workspace with sidebar navigation, chat history, and a code-aware chat input box. | HTML, CSS, JavaScript |
+| <img src="components/dynamic-notch-activity-indicator/preview.jpg" width="200" /> | **[Dynamic Notch Activity Indicator](components/dynamic-notch-activity-indicator)**<br>A macOS-style notch that morphs width and accent color to visualize live agent states like reading, writing, and running commands. | React, CSS |
 
 ### Cards & Widgets
 
 | Preview | Component | Stack |
 |---|---|---|
-| <img src="components/cd-peek-music-card/preview.jpg" width="200" /> | **[CD Peek Music Card](components/cd-peek-music-card)**<br>A white music card with a vinyl-like CD peeking from the top that spins, blurs with motion and expands into a full-card player on tap. | React, TypeScript, CSS |
-| <img src="components/cell-to-card-calendar-expansion/preview.jpg" width="200" /> | **[Cell-to-Card Calendar Expansion](components/cell-to-card-calendar-expansion)**<br>A themeable weekly calendar grid where clicking an event cell performs a FLIP animation into a centered detail card with backdrop blur. | React, TypeScript |
-| <img src="components/live-huddle-call-card/preview.jpg" width="200" /> | **[Live Huddle Call Card](components/live-huddle-call-card)**<br>A live group-call card showing talking avatars that splits its Join button into mic, camera, share, and leave controls. | React, TypeScript |
 | <img src="components/painted-orb-sound-picker/preview.jpg" width="200" /> | **[Painted Orb Sound Picker](components/painted-orb-sound-picker)**<br>A card pairing a shader-painted orb with an arced, scrollable list of sound names that play on selection or click. | React, TypeScript, WebGL2 |
+| <img src="components/cd-peek-music-card/preview.jpg" width="200" /> | **[CD Peek Music Card](components/cd-peek-music-card)**<br>A white music card with a vinyl-like CD peeking from the top that spins, blurs with motion and expands into a full-card player on tap. | React, TypeScript, CSS |
+| <img src="components/live-huddle-call-card/preview.jpg" width="200" /> | **[Live Huddle Call Card](components/live-huddle-call-card)**<br>A live group-call card showing talking avatars that splits its Join button into mic, camera, share, and leave controls. | React, TypeScript |
+| <img src="components/cell-to-card-calendar-expansion/preview.jpg" width="200" /> | **[Cell-to-Card Calendar Expansion](components/cell-to-card-calendar-expansion)**<br>A themeable weekly calendar grid where clicking an event cell performs a FLIP animation into a centered detail card with backdrop blur. | React, TypeScript |
 | <img src="components/voice-wired-day-planner-card/preview.jpg" width="200" /> | **[Voice-Wired Day Planner Card](components/voice-wired-day-planner-card)**<br>A filterable daily timeline card with completed/active/faded states, a dashed connector line, a voice-note waveform player, and a fully functional calendar modal. | React, TypeScript |
 
 ### Forms & Inputs
 
 | Preview | Component | Stack |
 |---|---|---|
-| <img src="components/add-product-wizard-modal/preview.jpg" width="200" /> | **[Add Product Wizard Modal](components/add-product-wizard-modal)**<br>A 4-step product-creation modal with drafts, drag-drop image upload, toggle settings, and an animated success screen. | React, Next.js, CSS |
+| <img src="components/sitefill-brand-autofill-card/preview.jpg" width="200" /> | **[SiteFill Brand Autofill Card](components/sitefill-brand-autofill-card)**<br>A white form card that scrapes a pasted website and fills brand fields one by one with shimmering, pixel-decoding text reveals. | React, CSS |
 | <img src="components/blue-shade-star-rating/preview.jpg" width="200" /> | **[Blue Shade Star Rating](components/blue-shade-star-rating)**<br>A draggable 1-5 star rating bar whose fill gradient deepens from pale to royal blue as value increases, with spring-popping stars. | React, TypeScript |
 | <img src="components/dynamic-island-feedback-notch/preview.jpg" width="200" /> | **[Dynamic Island Feedback Notch](components/dynamic-island-feedback-notch)**<br>A header-mounted notch that drops down, expands into a hoverable emoji poll, then slides away after submission with mode and theme switching. | React, CSS |
 | <img src="components/expandable-book-search-palette/preview.jpg" width="200" /> | **[Expandable Book Search Palette](components/expandable-book-search-palette)**<br>An expandable search bar that reveals a filterable genre grid via a grid-rows accordion trick, styled with clean editorial typography. | React, CSS |
-| <img src="components/sitefill-brand-autofill-card/preview.jpg" width="200" /> | **[SiteFill Brand Autofill Card](components/sitefill-brand-autofill-card)**<br>A white form card that scrapes a pasted website and fills brand fields one by one with shimmering, pixel-decoding text reveals. | React, CSS |
+| <img src="components/add-product-wizard-modal/preview.jpg" width="200" /> | **[Add Product Wizard Modal](components/add-product-wizard-modal)**<br>A 4-step product-creation modal with drafts, drag-drop image upload, toggle settings, and an animated success screen. | React, Next.js, CSS |
 
 ### Gallery & Images
 
 | Preview | Component | Stack |
 |---|---|---|
 | <img src="components/arc-fan-card-stack/preview.jpg" width="200" /> | **[Arc Fan Card Stack](components/arc-fan-card-stack)**<br>A stacked deck of picture cards that fans into an arc on hover or focus, with clickable lift and numbered labels. | React, TypeScript, CSS |
-| <img src="components/collapsing-cards-accordion/preview.jpg" width="200" /> | **[Collapsing Cards Accordion](components/collapsing-cards-accordion)**<br>A five-image horizontal accordion where hovering a card expands it with smooth flex transitions while others collapse to vertical wordmarks. | HTML, CSS, JavaScript |
-| <img src="components/phantom-infinite-gallery/preview.jpg" width="200" /> | **[Phantom Infinite Gallery](components/phantom-infinite-gallery)**<br>An infinite draggable/throwable image grid with cursor spotlight, 3D arc tilt, and a typewriter-caption focus mode on click. | HTML, CSS, JavaScript |
 | <img src="components/pill-hover-lightbox/preview.jpg" width="200" /> | **[Pill Hover Lightbox](components/pill-hover-lightbox)**<br>An image card that reveals a glass pill toolbar on hover and expands into a full-screen zoomable, draggable viewer on click. | React, TypeScript |
 | <img src="components/sketch-to-photo-reveal-slider/preview.jpg" width="200" /> | **[Sketch-To-Photo Reveal Slider](components/sketch-to-photo-reveal-slider)**<br>A draggable before/after image slider where a hand-drawn pencil sketch morphs into the finished photo along a springy, bending divider line. | React, TypeScript, Canvas |
+| <img src="components/phantom-infinite-gallery/preview.jpg" width="200" /> | **[Phantom Infinite Gallery](components/phantom-infinite-gallery)**<br>An infinite draggable/throwable image grid with cursor spotlight, 3D arc tilt, and a typewriter-caption focus mode on click. | HTML, CSS, JavaScript |
+| <img src="components/collapsing-cards-accordion/preview.jpg" width="200" /> | **[Collapsing Cards Accordion](components/collapsing-cards-accordion)**<br>A five-image horizontal accordion where hovering a card expands it with smooth flex transitions while others collapse to vertical wordmarks. | HTML, CSS, JavaScript |
 
 ### Buttons
 
 | Preview | Component | Stack |
 |---|---|---|
+| <img src="components/morphing-pop-like-heart/preview.jpg" width="200" /> | **[Morphing Pop Like Heart](components/morphing-pop-like-heart)**<br>A like button whose heart outline fills and morphs through a frame-accurate pop animation with a pink hover halo and tooltip. | React, TypeScript, CSS |
 | <img src="components/copyplus-dual-copy-button/preview.jpg" width="200" /> | **[CopyPlus Dual Copy Button](components/copyplus-dual-copy-button)**<br>A pixel-precise copy button with a dropdown for copying text only or text plus images, featuring an animated check state and swapping timestamp note. | React, TypeScript |
 | <img src="components/glossy-slider-call-button/preview.jpg" width="200" /> | **[Glossy Slider Call Button](components/glossy-slider-call-button)**<br>A dark pill button whose acid-green slider expands on hover, swapping a dotted arrow icon for a phone icon while the label fades away. | CSS |
 | <img src="components/isometric-mechanical-keycap/preview.jpg" width="200" /> | **[Isometric Mechanical Keycap](components/isometric-mechanical-keycap)**<br>A pure CSS/JS button styled as a physically extruded mechanical keycap in an isometric socket, with a snappy spring-press animation and theme-switchable colors. | HTML, CSS, JavaScript |
-| <img src="components/morphing-pop-like-heart/preview.jpg" width="200" /> | **[Morphing Pop Like Heart](components/morphing-pop-like-heart)**<br>A like button whose heart outline fills and morphs through a frame-accurate pop animation with a pink hover halo and tooltip. | React, TypeScript, CSS |
 
 ### Dashboards & Apps
 
 | Preview | Component | Stack |
 |---|---|---|
-| <img src="components/cohort-retention-chart/preview.jpg" width="200" /> | **[Cohort Retention Chart](components/cohort-retention-chart)**<br>An interactive cohort retention chart pairing a triangular heatmap grid with an above-grid curve, narrating insights through a dynamic headline. | React, TypeScript |
-| <img src="components/expressive-mail-empty-states/preview.jpg" width="200" /> | **[Expressive Mail Empty States](components/expressive-mail-empty-states)**<br>A mail app's empty and full folder screens come alive with an animated envelope, storage meter, and blur transitions between states. | React, TypeScript |
 | <img src="components/team-sprint-progress-graph/preview.jpg" width="200" /> | **[Team Sprint Progress Graph](components/team-sprint-progress-graph)**<br>A card showing per-person sprint progress lines with avatar endpoints, task lists, and add/toggle task controls in light or dark mode. | React, TypeScript |
+| <img src="components/expressive-mail-empty-states/preview.jpg" width="200" /> | **[Expressive Mail Empty States](components/expressive-mail-empty-states)**<br>A mail app's empty and full folder screens come alive with an animated envelope, storage meter, and blur transitions between states. | React, TypeScript |
+| <img src="components/cohort-retention-chart/preview.jpg" width="200" /> | **[Cohort Retention Chart](components/cohort-retention-chart)**<br>An interactive cohort retention chart pairing a triangular heatmap grid with an above-grid curve, narrating insights through a dynamic headline. | React, TypeScript |
 
 ### Text Animations
 
 | Preview | Component | Stack |
 |---|---|---|
+| <img src="components/line-by-line-scroll-reveal/preview.jpg" width="200" /> | **[Line-By-Line Scroll Reveal](components/line-by-line-scroll-reveal)**<br>A paragraph that splits into lines and rises into view on scroll, tinting into color with a staggered caption fade, reversible on scroll-up. | React, TypeScript |
 | <img src="components/burn-reveal-text-scene/preview.jpg" width="200" /> | **[Burn Reveal Text Scene](components/burn-reveal-text-scene)**<br>A scroll-pinned hero where paragraphs zoom in, hold, then dissolve glyph-by-glyph into fire with chromatic split and grain overlay. | HTML, CSS, JavaScript |
 | <img src="components/dot-matrix-cascade-typography/preview.jpg" width="200" /> | **[Dot-Matrix Cascade Typography](components/dot-matrix-cascade-typography)**<br>A canvas-based engine converts typed text into scanline dot arrays that cascade outward from a central axis with wave-eased timing and drifting hue color. | React, TypeScript |
-| <img src="components/line-by-line-scroll-reveal/preview.jpg" width="200" /> | **[Line-By-Line Scroll Reveal](components/line-by-line-scroll-reveal)**<br>A paragraph that splits into lines and rises into view on scroll, tinting into color with a staggered caption fade, reversible on scroll-up. | React, TypeScript |
 
 ### Hero Sections
 
@@ -169,15 +186,15 @@ Prefer to build it yourself? Paste the folder's `PROMPT.md` into your AI coding 
 
 | Preview | Component | Stack |
 |---|---|---|
-| <img src="components/diagonal-field-journal-scroll/preview.jpg" width="200" /> | **[Diagonal Field Journal Scroll](components/diagonal-field-journal-scroll)**<br>A pinned diagonal scroll through three vintage postage stamps, with a self-inking dotted trail and handwritten labels appearing like field notes. | React, TypeScript |
 | <img src="components/stacked-deck-scroll-reveal/preview.jpg" width="200" /> | **[Stacked Deck Scroll Reveal](components/stacked-deck-scroll-reveal)**<br>A pinned scroll sequence where staggered cards stack, then fly out one by one to reveal an editorial case-study deck. | GSAP, ScrollTrigger, Lenis, HTML/CSS |
+| <img src="components/diagonal-field-journal-scroll/preview.jpg" width="200" /> | **[Diagonal Field Journal Scroll](components/diagonal-field-journal-scroll)**<br>A pinned diagonal scroll through three vintage postage stamps, with a self-inking dotted trail and handwritten labels appearing like field notes. | React, TypeScript |
 
 ### Sign-up & Waitlist
 
 | Preview | Component | Stack |
 |---|---|---|
-| <img src="components/orbit-welcome-pentagon-card/preview.jpg" width="200" /> | **[Orbit Welcome Pentagon Card](components/orbit-welcome-pentagon-card)**<br>A square welcome card where five painted orbs fly in, ride a circle, spiral into a pentagon, then reveal a get-started prompt. | React, TypeScript, WebGL2 |
 | <img src="components/setupzoom-onboarding-flow/preview.jpg" width="200" /> | **[SetupZoom Onboarding Flow](components/setupzoom-onboarding-flow)**<br>A multi-step onboarding card that visually zooms into a live inbox mockup to preview each setup answer, with light and dark themes. | React, TypeScript |
+| <img src="components/orbit-welcome-pentagon-card/preview.jpg" width="200" /> | **[Orbit Welcome Pentagon Card](components/orbit-welcome-pentagon-card)**<br>A square welcome card where five painted orbs fly in, ride a circle, spiral into a pentagon, then reveal a get-started prompt. | React, TypeScript, WebGL2 |
 
 ### Sliders & Marquees
 
