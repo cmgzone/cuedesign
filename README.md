@@ -4,11 +4,11 @@
 
 <h1 align="center">Cue free components</h1>
 
-<p align="center">74 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
+<p align="center">75 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
 
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-000000?style=flat-square" />
-  <img alt="Components" src="https://img.shields.io/badge/components-74-000000?style=flat-square" />
+  <img alt="Components" src="https://img.shields.io/badge/components-75-000000?style=flat-square" />
   <img alt="React 18/19" src="https://img.shields.io/badge/React-18%20%7C%2019-000000?style=flat-square" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-ready-000000?style=flat-square" />
 </p>
@@ -48,6 +48,7 @@ The latest free components, newest first.
 
 | Preview | Component | Added |
 |---|---|---|
+| <img src="components/drip-share/preview.jpg" width="240" /> | **[Drip Share](components/drip-share)**<br>A photo that melts at its edge into liquid share drops for WhatsApp, Gmail, X, Telegram and copy, in light and dark themes. | 2026-12-26 |
 | <img src="components/coupon-wave/preview.jpg" width="240" /> | **[Coupon Wave](components/coupon-wave)**<br>An order card with a discount code field that sends a liquid rainbow ripple across the card when the code is applied, in light and dark themes. | 2026-12-25 |
 | <img src="components/agentfleet-branch-tree/preview.jpg" width="240" /> | **[AgentFleet Branch Tree](components/agentfleet-branch-tree)**<br>A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation. | 2026-12-25 |
 | <img src="components/team-sprint-progress-graph/preview.jpg" width="240" /> | **[Team Sprint Progress Graph](components/team-sprint-progress-graph)**<br>A card showing per-person sprint progress lines with avatar endpoints, task lists, and add/toggle task controls in light or dark mode. | 2026-12-25 |
@@ -55,7 +56,6 @@ The latest free components, newest first.
 | <img src="components/bell-notification-panel/preview.jpg" width="240" /> | **[Bell Notification Panel](components/bell-notification-panel)**<br>A header bell with a sliding-tab panel for approving, declining, replying to, or opening notifications inline. | 2026-12-24 |
 | <img src="components/phone-shaped-magazine-reader/preview.jpg" width="240" /> | **[Phone-Shaped Magazine Reader](components/phone-shaped-magazine-reader)**<br>A phone-sized scrollable reading experience with cover, article view, parallax photos and a pull-to-reveal next-article transition. | 2026-12-24 |
 | <img src="components/setupzoom-onboarding-flow/preview.jpg" width="240" /> | **[SetupZoom Onboarding Flow](components/setupzoom-onboarding-flow)**<br>A multi-step onboarding card that visually zooms into a live inbox mockup to preview each setup answer, with light and dark themes. | 2026-12-23 |
-| <img src="components/expressive-mail-empty-states/preview.jpg" width="240" /> | **[Expressive Mail Empty States](components/expressive-mail-empty-states)**<br>A mail app's empty and full folder screens come alive with an animated envelope, storage meter, and blur transitions between states. | 2026-12-23 |
 
 ## Components
 
@@ -137,6 +137,7 @@ By category, newest first.
 
 | Preview | Component | Stack |
 |---|---|---|
+| <img src="components/drip-share/preview.jpg" width="200" /> | **[Drip Share](components/drip-share)**<br>A photo that melts at its edge into liquid share drops for WhatsApp, Gmail, X, Telegram and copy, in light and dark themes. | React, TypeScript, WebGL |
 | <img src="components/arc-fan-card-stack/preview.jpg" width="200" /> | **[Arc Fan Card Stack](components/arc-fan-card-stack)**<br>A stacked deck of picture cards that fans into an arc on hover or focus, with clickable lift and numbered labels. | React, TypeScript, CSS |
 | <img src="components/pill-hover-lightbox/preview.jpg" width="200" /> | **[Pill Hover Lightbox](components/pill-hover-lightbox)**<br>An image card that reveals a glass pill toolbar on hover and expands into a full-screen zoomable, draggable viewer on click. | React, TypeScript |
 | <img src="components/sketch-to-photo-reveal-slider/preview.jpg" width="200" /> | **[Sketch-To-Photo Reveal Slider](components/sketch-to-photo-reveal-slider)**<br>A draggable before/after image slider where a hand-drawn pencil sketch morphs into the finished photo along a springy, bending divider line. | React, TypeScript, Canvas |
