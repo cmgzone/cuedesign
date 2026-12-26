@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://cuedesign.space"><img src="https://www.cuedesign.space/alok.png" alt="Alok, who makes Cue" width="96" height="96" /></a>
+</p>
+
 <h1 align="center">Cue free components</h1>
 
 <p align="center">75 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
@@ -250,5 +254,7 @@ You've seen the 75 free ones. There are 400+ pro components at cuedesign.space, 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+The MIT license covers the component code only. The avatar at the top of this page and the Cue name and logo are not part of it: © 2026 Alok Srivastava, all rights reserved. Please don't copy, edit or reuse them.
 
 Demo photos in the components link to third-party images and are there for the demo only. They are not covered by the license; replace them with your own.
