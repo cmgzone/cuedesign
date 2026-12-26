@@ -4,11 +4,11 @@
 
 <h1 align="center">Cue free components</h1>
 
-<p align="center">75 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
+<p align="center">76 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
 
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-000000?style=flat-square" />
-  <img alt="Components" src="https://img.shields.io/badge/components-75-000000?style=flat-square" />
+  <img alt="Components" src="https://img.shields.io/badge/components-76-000000?style=flat-square" />
   <img alt="React 18/19" src="https://img.shields.io/badge/React-18%20%7C%2019-000000?style=flat-square" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-ready-000000?style=flat-square" />
 </p>
@@ -19,7 +19,7 @@
 
 <p align="center"><a href="https://cuedesign.space"><img src="./assets/preview.jpg" alt="A grid of Cue components" width="960" /></a></p>
 
-<p align="center">These 75 are free, forever. They're my contribution for everyone who can't afford premium resources but still deserves quality.</p>
+<p align="center">These 76 are free, forever. They're my contribution for everyone who can't afford premium resources but still deserves quality.</p>
 
 <p align="center"><b>Building something bigger? <a href="https://cuedesign.space">See 400+ pro components on cuedesign.space →</a></b></p>
 
@@ -52,6 +52,7 @@ The latest free components, newest first.
 
 | Preview | Component | Added |
 |---|---|---|
+| <img src="components/radial-ring-theme-button/preview.jpg" width="240" /> | **[Radial Ring Theme Button](components/radial-ring-theme-button)**<br>A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press. | 2026-12-26 |
 | <img src="components/drip-share/preview.jpg" width="240" /> | **[Drip Share](components/drip-share)**<br>A photo that melts at its edge into liquid share drops for WhatsApp, Gmail, X, Telegram and copy, in light and dark themes. | 2026-12-26 |
 | <img src="components/coupon-wave/preview.jpg" width="240" /> | **[Coupon Wave](components/coupon-wave)**<br>An order card with a discount code field that sends a liquid rainbow ripple across the card when the code is applied, in light and dark themes. | 2026-12-25 |
 | <img src="components/agentfleet-branch-tree/preview.jpg" width="240" /> | **[AgentFleet Branch Tree](components/agentfleet-branch-tree)**<br>A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation. | 2026-12-25 |
@@ -59,7 +60,6 @@ The latest free components, newest first.
 | <img src="components/ai-email-edit-review/preview.jpg" width="240" /> | **[AI Email Edit Review](components/ai-email-edit-review)**<br>An email draft window where AI-suggested phrase edits can be accepted or rejected inline with animated diffs and undo. | 2026-12-24 |
 | <img src="components/bell-notification-panel/preview.jpg" width="240" /> | **[Bell Notification Panel](components/bell-notification-panel)**<br>A header bell with a sliding-tab panel for approving, declining, replying to, or opening notifications inline. | 2026-12-24 |
 | <img src="components/phone-shaped-magazine-reader/preview.jpg" width="240" /> | **[Phone-Shaped Magazine Reader](components/phone-shaped-magazine-reader)**<br>A phone-sized scrollable reading experience with cover, article view, parallax photos and a pull-to-reveal next-article transition. | 2026-12-24 |
-| <img src="components/setupzoom-onboarding-flow/preview.jpg" width="240" /> | **[SetupZoom Onboarding Flow](components/setupzoom-onboarding-flow)**<br>A multi-step onboarding card that visually zooms into a live inbox mockup to preview each setup answer, with light and dark themes. | 2026-12-23 |
 
 ## Components
 
@@ -152,6 +152,7 @@ By category, newest first.
 
 | Preview | Component | Stack |
 |---|---|---|
+| <img src="components/radial-ring-theme-button/preview.jpg" width="200" /> | **[Radial Ring Theme Button](components/radial-ring-theme-button)**<br>A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press. | React, TypeScript, WebGL |
 | <img src="components/morphing-pop-like-heart/preview.jpg" width="200" /> | **[Morphing Pop Like Heart](components/morphing-pop-like-heart)**<br>A like button whose heart outline fills and morphs through a frame-accurate pop animation with a pink hover halo and tooltip. | React, TypeScript, CSS |
 | <img src="components/copyplus-dual-copy-button/preview.jpg" width="200" /> | **[CopyPlus Dual Copy Button](components/copyplus-dual-copy-button)**<br>A pixel-precise copy button with a dropdown for copying text only or text plus images, featuring an animated check state and swapping timestamp note. | React, TypeScript |
 | <img src="components/glossy-slider-call-button/preview.jpg" width="200" /> | **[Glossy Slider Call Button](components/glossy-slider-call-button)**<br>A dark pill button whose acid-green slider expands on hover, swapping a dotted arrow icon for a phone icon while the label fades away. | CSS |
@@ -247,7 +248,7 @@ By category, newest first.
 
 ## Need more?
 
-You've seen the 75 free ones. There are 400+ pro components at cuedesign.space, each with live previews, full code and the AI prompt. Going Pro also keeps the free ones coming every week.
+You've seen the 76 free ones. There are 400+ pro components at cuedesign.space, each with live previews, full code and the AI prompt. Going Pro also keeps the free ones coming every week.
 
 **[Browse all 400+ →](https://cuedesign.space)**
 
