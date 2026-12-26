@@ -1,6 +1,6 @@
 "use client"
 // Cue: Team Sprint Progress Graph, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * TeamProgress: a sprint progress graph for a team (React 18/19 + TypeScript, no dependencies).
  *

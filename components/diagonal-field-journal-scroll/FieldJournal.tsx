@@ -1,6 +1,6 @@
 "use client";
 // Cue: Diagonal Field Journal Scroll, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * FieldJournal (Diagonal Field Journal Scroll): a scroll story that travels diagonally down-right across three vintage
  * postage stamps (React 18/19 + TypeScript, no dependencies).

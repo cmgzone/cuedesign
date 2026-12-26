@@ -1,6 +1,6 @@
 "use client";
 // Cue: SiteFill Brand Autofill Card, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * SiteFill — a "fill it from my website" form card (React 18/19, no deps).
  *  The user types their website and presses "Fill it for me". Every field turns into a soft shimmer while the site is

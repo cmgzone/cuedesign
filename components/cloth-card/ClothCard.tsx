@@ -1,6 +1,6 @@
 "use client"
 // Cue: Cloth Card, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * ClothCard: a picture printed on a piece of woven cloth, hanging from two
  * pins. It is a real cloth simulation (WebGL, three.js): the cloth sags

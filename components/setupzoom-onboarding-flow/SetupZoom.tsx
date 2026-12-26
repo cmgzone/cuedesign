@@ -1,6 +1,6 @@
 "use client"
 // Cue: SetupZoom Onboarding Flow, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * SetupZoom: onboarding where every answer is seen in the product (React 18/19 + TypeScript, no dependencies).
  *

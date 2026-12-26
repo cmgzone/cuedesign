@@ -1,6 +1,6 @@
 "use client";
 // Cue: Paper Fold Showcase, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * PaperFold (Paper Fold Showcase): one poster on a black stage. Hover and the paper bends toward the pointer with a
  * halftone print showing through; click and it folds diagonally from the bottom-left corner like cloth, flips over and

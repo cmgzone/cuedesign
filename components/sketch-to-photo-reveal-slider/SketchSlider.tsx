@@ -1,6 +1,6 @@
 "use client";
 // Cue: Sketch-To-Photo Reveal Slider, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * SketchSlider — a before/after slider: a black-and-white pencil sketch on one side, the finished picture on the other
  * (React 18/19, no deps).

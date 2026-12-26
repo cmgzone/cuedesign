@@ -1,6 +1,6 @@
 "use client";
 // Cue: 3D Envelope Stamp Collector, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * EnvelopeStamps (3D Envelope Stamp Collector): two tilted envelopes stacked like a card mockup. Hover one and its
  * two doors swing open and the stamps lift; click and the stamps fly out in a paper arc and land facing you; click

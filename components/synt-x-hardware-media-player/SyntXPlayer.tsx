@@ -1,6 +1,6 @@
 "use client";
 // Cue: Synt-X Hardware Media Player, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 
 /**
  * SYNT-X 01 — Branded Audio-Visual Player (React + TypeScript)

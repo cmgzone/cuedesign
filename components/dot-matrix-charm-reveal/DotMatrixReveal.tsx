@@ -1,6 +1,6 @@
 "use client";
 // Cue: Dot Matrix Charm Reveal, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * DotMatrixReveal — a hero section where a 3D metal charm on a chain is first drawn as a matrix of tiny glowing digits,
  * then turns real (React 18/19 + three).

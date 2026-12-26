@@ -1,17 +1,15 @@
-MIT + Commons Clause, with credit
+MIT + Commons Clause, credit optional
 
 Copyright (c) 2026 Cue (cuedesign.space)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to use,
 copy, modify, merge, publish and distribute the Software as part of an
-application, website or other product, personal or commercial, subject to the
-following conditions:
+application, website or other product, personal or commercial, on these terms:
 
-1. Credit. The above copyright notice and this license, or a comment with a
-   link to https://cuedesign.space, must stay in all copies or substantial
-   portions of the source code of the Software. A visible credit in your
-   product is welcome but not required.
+1. Credit is optional. If you feel like it, credit Cue with a link to
+   https://cuedesign.space. If you don't, that is fine too. You may remove the
+   Cue comment and this notice from the files you use.
 
 2. No selling the components. You may not sell, sublicense or redistribute the
    components themselves, changed or unchanged, on their own or as part of a

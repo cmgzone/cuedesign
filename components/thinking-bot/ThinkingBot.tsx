@@ -1,6 +1,6 @@
 "use client"
 // Cue: Thinking Bot, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * ThinkingBot: an AI "working…" indicator with a tiny bot inside (React 18/19 + TypeScript, no dependencies).
  *

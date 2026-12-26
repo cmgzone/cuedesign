@@ -1,6 +1,6 @@
 "use client";
 // Cue: Line-By-Line Scroll Reveal, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 
 /**
  * LineReveal — a paragraph that reveals line by line as it scrolls into view (React 18/19 + TypeScript, no dependencies).

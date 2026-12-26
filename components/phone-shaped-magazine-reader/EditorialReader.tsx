@@ -1,6 +1,6 @@
 "use client"
 // Cue: Phone-Shaped Magazine Reader, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 /**
  * EditorialReader: a magazine in one scroll, in the shape of a phone (React 18/19 + TypeScript, no dependencies).
  *

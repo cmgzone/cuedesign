@@ -1,6 +1,6 @@
 "use client";
 // Cue: Glossy Slider Call Button, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 
 /* ============================================================================
    BookCallButton — glossy black pill with an expanding acid-green slider

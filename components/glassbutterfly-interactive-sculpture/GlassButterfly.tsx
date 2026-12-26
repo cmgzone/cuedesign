@@ -1,6 +1,6 @@
 "use client";
 // Cue: GlassButterfly Interactive Sculpture, https://cuedesign.space
-// Free to use in your products. Please keep this credit, and don't resell the component itself.
+// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
 
 /**
  * GlassButterfly — a 3D glass butterfly that floats, beats its wings and answers your hand (React 18/19 + three).
