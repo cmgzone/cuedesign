@@ -1,3 +1,5 @@
+// Cue: Chained Spring Arc Carousel, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * ArcCarousel — a fanned wheel of photo cards on a grey arch, with chained spring physics (React 18/19, no deps).

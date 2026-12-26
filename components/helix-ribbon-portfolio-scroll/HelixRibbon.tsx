@@ -1,3 +1,5 @@
+// Cue: Helix Ribbon Portfolio Scroll, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * HelixRibbon (Helix Ribbon Portfolio Scroll): a looping, twisting 3D ribbon of poster cards threads in front of and

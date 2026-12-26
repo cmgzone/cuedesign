@@ -1,3 +1,5 @@
+// Cue: Live Huddle Call Card, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * HuddleCard — a live group-call ("huddle") card: see who is in the call and who is talking, join with one click,

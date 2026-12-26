@@ -1,3 +1,5 @@
+// Cue: Dot-Matrix Cascade Typography, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * DotCascade (Mathematical Dot-Matrix Cascade): a word drawn as 10 rows of round-capped dashes on white. The word is

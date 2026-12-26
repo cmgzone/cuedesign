@@ -1,3 +1,5 @@
+// Cue: Synt-X Hardware Media Player, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 
 /**

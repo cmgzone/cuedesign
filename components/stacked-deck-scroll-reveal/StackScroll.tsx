@@ -1,3 +1,5 @@
+// Cue: Stacked Deck Scroll Reveal, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 
 import { useEffect, useRef } from "react";

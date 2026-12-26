@@ -1,3 +1,5 @@
+// Cue: Tilt Stack Drop Cards, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * TiltDrop (Tilt Stack Drop Cards): seven portrait profile cards stacked with alternating tilts (React 18/19 +

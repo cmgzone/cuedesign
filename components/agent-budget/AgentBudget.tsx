@@ -1,3 +1,5 @@
+// Cue: Agent Budget, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * AgentBudget — a spending limit for an AI agent, small enough for the corner of a dashboard. React 18/19, no dependencies.

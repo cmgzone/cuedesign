@@ -1,16 +1,25 @@
-MIT License
+MIT + Commons Clause, with credit
 
 Copyright (c) 2026 Cue (cuedesign.space)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish and distribute the Software as part of an
+application, website or other product, personal or commercial, subject to the
+following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Credit. The above copyright notice and this license, or a comment with a
+   link to https://cuedesign.space, must stay in all copies or substantial
+   portions of the source code of the Software. A visible credit in your
+   product is welcome but not required.
+
+2. No selling the components. You may not sell, sublicense or redistribute the
+   components themselves, changed or unchanged, on their own or as part of a
+   component library, UI kit, template pack, prompt pack or similar product
+   whose value comes mainly from the components.
+
+You may sell the products you build with the components, and do paid client
+work with them.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

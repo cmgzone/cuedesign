@@ -1,3 +1,5 @@
+// Cue: Morphing Blob Testimonial Cards, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * BlobCards (Morphing Blob Testimonial Cards): an editorial serif header over a horizontal row of testimonial cards.

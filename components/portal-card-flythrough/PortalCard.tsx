@@ -1,3 +1,5 @@
+// Cue: Portal Card Flythrough, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client"
 /**
  * PortalCard: a card that is a window into a 3D world. Behind the glass sits

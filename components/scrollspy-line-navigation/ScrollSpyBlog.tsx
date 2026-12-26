@@ -1,3 +1,5 @@
+// Cue: Scrollspy Line Navigation, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * ScrollSpyBlog (Scrollspy Line Navigation Blog): a minimal, dense blog page (Inter, white, #333 text) with a header

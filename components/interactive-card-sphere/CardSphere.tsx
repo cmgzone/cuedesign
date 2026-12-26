@@ -1,3 +1,5 @@
+// Cue: Interactive Card Sphere, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * CardSphere — an interactive field of photo cards on a transparent sphere. Each card's edges melt into a soft progressive blur.

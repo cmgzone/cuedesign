@@ -1,3 +1,5 @@
+// Cue: Coupon Wave, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * CouponWave — an order card with a discount code field. When a code works, the Apply button opens into the applied code

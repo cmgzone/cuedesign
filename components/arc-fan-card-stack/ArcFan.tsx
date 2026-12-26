@@ -1,3 +1,5 @@
+// Cue: Arc Fan Card Stack, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * ArcFan — a stack of picture cards that fans out into an arc (React 18/19, no deps).

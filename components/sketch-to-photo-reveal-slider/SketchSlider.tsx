@@ -1,3 +1,5 @@
+// Cue: Sketch-To-Photo Reveal Slider, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * SketchSlider — a before/after slider: a black-and-white pencil sketch on one side, the finished picture on the other

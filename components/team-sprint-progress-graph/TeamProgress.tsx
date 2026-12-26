@@ -1,3 +1,5 @@
+// Cue: Team Sprint Progress Graph, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 // @ts-nocheck: the chart runs as plain DOM code inside its own shadow root (see mount); the props are typed below
 "use client"
 /**

@@ -1,3 +1,5 @@
+// Cue: Collapsing Cards Accordion, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 
 import { useState, type CSSProperties } from "react";

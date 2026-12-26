@@ -1,3 +1,5 @@
+// Cue: Mouse-Trail Image Bounce, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * ImageBounce (Mouse-Trail Image Bounce): move the pointer and photos pop out under it, bounce on the floor, tilt and

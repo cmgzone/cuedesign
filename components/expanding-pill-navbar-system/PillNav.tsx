@@ -1,3 +1,5 @@
+// Cue: Expanding Pill Navbar System, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * PillNav (Expanding Pill Navbar System): a compact top-centre capsule navbar (React 18/19 + TypeScript, no deps).

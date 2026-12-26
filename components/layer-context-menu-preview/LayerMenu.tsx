@@ -1,3 +1,5 @@
+// Cue: Layer Context Menu Preview, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * LayerMenu — a dark right-click menu for a canvas layer, with a live preview card that shows what each action does

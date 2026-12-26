@@ -1,3 +1,5 @@
+// Cue: Cloud Voice Orb, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client"
 /**
  * VoiceOrb: a "talk to the AI" voice card (React 18/19 + TypeScript, no dependencies, WebGL2).

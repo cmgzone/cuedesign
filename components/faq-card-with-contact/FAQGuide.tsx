@@ -1,3 +1,5 @@
+// Cue: FAQ Card With Contact, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * FAQGuide: an FAQ card. Left: a small label, the heading, and at the bottom "Still have a question?" with a blue

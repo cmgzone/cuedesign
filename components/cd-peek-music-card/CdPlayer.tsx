@@ -1,3 +1,5 @@
+// Cue: CD Peek Music Card, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client"
 /**
  * CdPlayer: a music card with a CD peeking out of its top (React 18/19 + TypeScript, no dependencies).

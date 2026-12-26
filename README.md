@@ -7,7 +7,7 @@
 <p align="center">77 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
 
 <p align="center">
-  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-000000?style=flat-square" />
+  <img alt="License: MIT + Commons Clause" src="https://img.shields.io/badge/license-MIT%20%2B%20Commons%20Clause-000000?style=flat-square" />
   <img alt="Components" src="https://img.shields.io/badge/components-77-000000?style=flat-square" />
   <img alt="React 18/19" src="https://img.shields.io/badge/React-18%20%7C%2019-000000?style=flat-square" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-ready-000000?style=flat-square" />
@@ -263,8 +263,12 @@ You've seen the 77 free ones. There are 400+ pro components at cuedesign.space, 
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT + Commons Clause. See [LICENSE](LICENSE).
 
-The MIT license covers the component code only. The avatar at the top of this page and the Cue name and logo are not part of it: © 2026 Alok Srivastava, all rights reserved. Please don't copy, edit or reuse them.
+- **Yes:** use the components for free in any website, app or client project, including ones you sell.
+- **Please keep the credit:** leave the Cue line at the top of each file.
+- **No:** don't sell or redistribute the components themselves, alone or in a kit, library or template pack.
+
+The license covers the component code and prompts only. The avatar at the top of this page and the Cue name and logo are not part of it: © 2026 Alok Srivastava, all rights reserved. Please don't copy, edit or reuse them.
 
 Demo photos in the components link to third-party images and are there for the demo only. They are not covered by the license; replace them with your own.

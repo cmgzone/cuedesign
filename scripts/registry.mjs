@@ -1,4 +1,5 @@
-// Builds the shadcn registry (registry.json) from the components folder, and writes the install lines in the README.
+// Builds the shadcn registry (registry.json) from the components folder, writes the install lines in the README,
+// and puts the credit line on top of every component.
 // People then install with: npx shadcn@latest add madewithcue/cuedesign/<name>
 // Run it after adding or changing a component: node scripts/registry.mjs
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -34,6 +35,8 @@ for (const name of readdirSync("components").sort()) {
   if (!file) { skipped.push(name); continue; }
   if (!info[name]) throw new Error(`${name} is not in the README`);
   const path = `components/${name}/${file}`;
+  const code = readFileSync(path, "utf8").replace(/^\uFEFF/, "");
+  if (!code.startsWith("// Cue: ")) writeFileSync(path, `// Cue: ${info[name].title}, ${HOME}\n// Free to use in your products. Please keep this credit, and don't resell the component itself.\n${code}`);
   const dependencies = packages(read(path));
   const devDependencies = dependencies.map((d) => TYPES[d]).filter(Boolean);
   items.push({

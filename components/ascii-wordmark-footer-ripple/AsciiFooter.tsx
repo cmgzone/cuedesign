@@ -1,3 +1,5 @@
+// Cue: Ascii Wordmark Footer Ripple, https://cuedesign.space
+// Free to use in your products. Please keep this credit, and don't resell the component itself.
 "use client";
 /**
  * AsciiFooter — a clean site footer whose giant brand wordmark is drawn from ASCII characters (React 18/19, no deps).
