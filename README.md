@@ -4,11 +4,11 @@
 
 <h1 align="center">Cue free components</h1>
 
-<p align="center">76 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
+<p align="center">77 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
 
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-000000?style=flat-square" />
-  <img alt="Components" src="https://img.shields.io/badge/components-76-000000?style=flat-square" />
+  <img alt="Components" src="https://img.shields.io/badge/components-77-000000?style=flat-square" />
   <img alt="React 18/19" src="https://img.shields.io/badge/React-18%20%7C%2019-000000?style=flat-square" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-ready-000000?style=flat-square" />
 </p>
@@ -19,7 +19,7 @@
 
 <p align="center"><a href="https://cuedesign.space"><img src="./assets/preview.jpg" alt="A grid of Cue components" width="960" /></a></p>
 
-<p align="center">These 76 are free, forever. They're my contribution for everyone who can't afford premium resources but still deserves quality.</p>
+<p align="center">These 77 are free, forever. They're my contribution for everyone who can't afford premium resources but still deserves quality.</p>
 
 <p align="center"><b>Building something bigger? <a href="https://cuedesign.space">See 400+ pro components on cuedesign.space →</a></b></p>
 
@@ -52,6 +52,7 @@ The latest free components, newest first.
 
 | Preview | Component | Added |
 |---|---|---|
+| <img src="components/agent-budget/preview.jpg" width="240" /> | **[Agent Budget](components/agent-budget)**<br>A small card that shows what each AI model has spent. Drag the line to change the limit, and the agent stops and asks before it goes over. | 2026-12-26 |
 | <img src="components/radial-wave-day-night-cta/preview.jpg" width="240" /> | **[Radial Wave Day/Night CTA](components/radial-wave-day-night-cta)**<br>A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press. | 2026-12-26 |
 | <img src="components/drip-share/preview.jpg" width="240" /> | **[Drip Share](components/drip-share)**<br>A photo that melts at its edge into liquid share drops for WhatsApp, Gmail, X, Telegram and copy, in light and dark themes. | 2026-12-26 |
 | <img src="components/coupon-wave/preview.jpg" width="240" /> | **[Coupon Wave](components/coupon-wave)**<br>An order card with a discount code field that sends a liquid rainbow ripple across the card when the code is applied, in light and dark themes. | 2026-12-25 |
@@ -59,7 +60,6 @@ The latest free components, newest first.
 | <img src="components/team-sprint-progress-graph/preview.jpg" width="240" /> | **[Team Sprint Progress Graph](components/team-sprint-progress-graph)**<br>A card showing per-person sprint progress lines with avatar endpoints, task lists, and add/toggle task controls in light or dark mode. | 2026-12-25 |
 | <img src="components/ai-email-edit-review/preview.jpg" width="240" /> | **[AI Email Edit Review](components/ai-email-edit-review)**<br>An email draft window where AI-suggested phrase edits can be accepted or rejected inline with animated diffs and undo. | 2026-12-24 |
 | <img src="components/bell-notification-panel/preview.jpg" width="240" /> | **[Bell Notification Panel](components/bell-notification-panel)**<br>A header bell with a sliding-tab panel for approving, declining, replying to, or opening notifications inline. | 2026-12-24 |
-| <img src="components/phone-shaped-magazine-reader/preview.jpg" width="240" /> | **[Phone-Shaped Magazine Reader](components/phone-shaped-magazine-reader)**<br>A phone-sized scrollable reading experience with cover, article view, parallax photos and a pull-to-reveal next-article transition. | 2026-12-24 |
 
 ## Components
 
@@ -110,6 +110,7 @@ By category, newest first.
 
 | Preview | Component | Stack |
 |---|---|---|
+| <img src="components/agent-budget/preview.jpg" width="200" /> | **[Agent Budget](components/agent-budget)**<br>A small card that shows what each AI model has spent. Drag the line to change the limit, and the agent stops and asks before it goes over. | React, TypeScript, Canvas |
 | <img src="components/agentfleet-branch-tree/preview.jpg" width="200" /> | **[AgentFleet Branch Tree](components/agentfleet-branch-tree)**<br>A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation. | React, TypeScript |
 | <img src="components/ai-email-edit-review/preview.jpg" width="200" /> | **[AI Email Edit Review](components/ai-email-edit-review)**<br>An email draft window where AI-suggested phrase edits can be accepted or rejected inline with animated diffs and undo. | React, TypeScript |
 | <img src="components/cloud-voice-orb/preview.jpg" width="200" /> | **[Cloud Voice Orb](components/cloud-voice-orb)**<br>A talk-to-AI voice card with a soft blue orb that has white clouds slowly flowing inside it. Tap Talk and it splits into Mute, Pause and End. The orb swells with your voice while listening, swirls while thinking and turns lavender while speaking. You can drive the state and loudness from your app. | React, TypeScript, WebGL2 |
@@ -248,7 +249,7 @@ By category, newest first.
 
 ## Need more?
 
-You've seen the 76 free ones. There are 400+ pro components at cuedesign.space, each with live previews, full code and the AI prompt. Going Pro also keeps the free ones coming every week.
+You've seen the 77 free ones. There are 400+ pro components at cuedesign.space, each with live previews, full code and the AI prompt. Going Pro also keeps the free ones coming every week.
 
 **[Browse all 400+ →](https://cuedesign.space)**
 
