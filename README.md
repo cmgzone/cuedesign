@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cuedesign.space"><img src="https://www.cuedesign.space/alok.png" alt="Alok, who makes Cue" width="96" height="96" /></a>
+  <a href="https://cuedesign.space"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cuedesign.space/alok-dark.png" /><img src="https://www.cuedesign.space/alok.png?v=2" alt="Alok, who makes Cue" width="96" height="96" /></picture></a>
 </p>
 
 <h1 align="center">Cue free components</h1>
