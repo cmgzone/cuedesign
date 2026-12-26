@@ -52,7 +52,7 @@ The latest free components, newest first.
 
 | Preview | Component | Added |
 |---|---|---|
-| <img src="components/radial-ring-theme-button/preview.jpg" width="240" /> | **[Radial Ring Theme Button](components/radial-ring-theme-button)**<br>A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press. | 2026-12-26 |
+| <img src="components/radial-wave-day-night-cta/preview.jpg" width="240" /> | **[Radial Wave Day/Night CTA](components/radial-wave-day-night-cta)**<br>A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press. | 2026-12-26 |
 | <img src="components/drip-share/preview.jpg" width="240" /> | **[Drip Share](components/drip-share)**<br>A photo that melts at its edge into liquid share drops for WhatsApp, Gmail, X, Telegram and copy, in light and dark themes. | 2026-12-26 |
 | <img src="components/coupon-wave/preview.jpg" width="240" /> | **[Coupon Wave](components/coupon-wave)**<br>An order card with a discount code field that sends a liquid rainbow ripple across the card when the code is applied, in light and dark themes. | 2026-12-25 |
 | <img src="components/agentfleet-branch-tree/preview.jpg" width="240" /> | **[AgentFleet Branch Tree](components/agentfleet-branch-tree)**<br>A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation. | 2026-12-25 |
@@ -152,7 +152,7 @@ By category, newest first.
 
 | Preview | Component | Stack |
 |---|---|---|
-| <img src="components/radial-ring-theme-button/preview.jpg" width="200" /> | **[Radial Ring Theme Button](components/radial-ring-theme-button)**<br>A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press. | React, TypeScript, WebGL |
+| <img src="components/radial-wave-day-night-cta/preview.jpg" width="200" /> | **[Radial Wave Day/Night CTA](components/radial-wave-day-night-cta)**<br>A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press. | React, TypeScript, WebGL |
 | <img src="components/morphing-pop-like-heart/preview.jpg" width="200" /> | **[Morphing Pop Like Heart](components/morphing-pop-like-heart)**<br>A like button whose heart outline fills and morphs through a frame-accurate pop animation with a pink hover halo and tooltip. | React, TypeScript, CSS |
 | <img src="components/copyplus-dual-copy-button/preview.jpg" width="200" /> | **[CopyPlus Dual Copy Button](components/copyplus-dual-copy-button)**<br>A pixel-precise copy button with a dropdown for copying text only or text plus images, featuring an animated check state and swapping timestamp note. | React, TypeScript |
 | <img src="components/glossy-slider-call-button/preview.jpg" width="200" /> | **[Glossy Slider Call Button](components/glossy-slider-call-button)**<br>A dark pill button whose acid-green slider expands on hover, swapping a dotted arrow icon for a phone icon while the label fades away. | CSS |
