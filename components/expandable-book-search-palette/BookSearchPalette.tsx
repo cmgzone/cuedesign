@@ -1,6 +1,6 @@
+"use client";
 // Cue: Expandable Book Search Palette, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 
 /**
  * Book Search Palette — Expandable Command Bar with Genre Grid

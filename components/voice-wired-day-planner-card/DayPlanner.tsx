@@ -1,6 +1,6 @@
+"use client";
 // Cue: Voice-Wired Day Planner Card, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 /**
  * DayPlanner (Voice-Wired Day Planner Card): a 310px tasks & events card with filter pills, a timeline whose rows are
  * completed / active / faded / upcoming (tap a row to make it the current one), a dashed blue connector from the last

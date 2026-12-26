@@ -1,6 +1,6 @@
+"use client";
 // Cue: Pill Hover Lightbox, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 /**
  * ImageLightbox — an image card that opens into a full-screen viewer (React 18/19, no deps).
  *  Hover the card: a soft glass pill fades in at its top-right with two round buttons, Share and Bookmark, each with a

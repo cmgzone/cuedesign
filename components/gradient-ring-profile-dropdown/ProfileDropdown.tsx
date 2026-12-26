@@ -1,6 +1,6 @@
+"use client";
 // Cue: Gradient-Ring Profile Dropdown, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 /**
  * ProfileDropdown (Gradient-Ring Profile Dropdown): an action bar with a round sun/moon theme toggle and a
  * gradient-ring avatar. Hover (or tap) the avatar to open a 250px menu with staggered slide-in items, a PRO badge

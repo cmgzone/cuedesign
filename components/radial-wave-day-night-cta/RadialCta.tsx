@@ -1,6 +1,6 @@
+"use client";
 // Cue: Radial Wave Day/Night CTA, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 /**
  * RadialCta — a call to action that turns the whole page. React 18/19, no dependencies.
  *

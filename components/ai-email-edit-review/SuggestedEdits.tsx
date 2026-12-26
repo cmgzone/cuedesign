@@ -1,6 +1,6 @@
+"use client"
 // Cue: AI Email Edit Review, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client"
 /**
  * SuggestedEdits: an email draft with an AI agent's suggested edits, reviewed one by one (React 18/19 + TypeScript, no dependencies).
  *

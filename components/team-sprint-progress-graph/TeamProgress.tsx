@@ -1,7 +1,6 @@
+"use client"
 // Cue: Team Sprint Progress Graph, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-// @ts-nocheck: the chart runs as plain DOM code inside its own shadow root (see mount); the props are typed below
-"use client"
 /**
  * TeamProgress: a sprint progress graph for a team (React 18/19 + TypeScript, no dependencies).
  *
@@ -142,7 +141,7 @@ svg.g{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 @media(prefers-reduced-motion:reduce){.tpg *{transition:none!important}}
 `
 
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]))
+const esc = (s?: any) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c] as string))
 const fmt = (s: string, o: Record<string, unknown>) => s.replace(/\{(\w+)\}/g, (_, k) => String(o[k] ?? ""))
 const CK = '<svg viewBox="0 0 12 12"><path d="M2.5 6.3l2.4 2.4 4.6-5"/></svg>'
 function avatar(a: Avatar | undefined, size: number) {
@@ -154,52 +153,52 @@ function avatar(a: Avatar | undefined, size: number) {
   return `<span class="av" style="${st};background-image:url('${esc(a.url)}');background-size:${sc * 100}% auto;background-position:${px.toFixed(1)}% ${py.toFixed(1)}%"></span>`
 }
 
-function mount(sr: ShadowRoot, o, T, P) {
-  const S = o.sprint, timers = []
-  const M = o.members.map((m) => ({ ...m, tasks: m.tasks.map((t) => ({ ...t })) }))
-  const doneOf = (m) => m.tasks.filter((t) => t.state === "done").length
+function mount(sr: ShadowRoot, o?: any, T?: any, P?: any) {
+  const S = o.sprint, timers: any = []
+  const M = o.members.map((m?: any) => ({ ...m, tasks: m.tasks.map((t?: any) => ({ ...t })) }))
+  const doneOf = (m?: any) => m.tasks.filter((t?: any) => t.state === "done").length
   // history: tasks closed each day; the last day absorbs the difference so the line always ends at today's real count
-  M.forEach((m) => {
+  M.forEach((m?: any) => {
     let d = m.daily && m.daily.length ? m.daily.slice(0, S.today) : []
     while (d.length < S.today) d.push(0)
-    if (!(m.daily && m.daily.length)) { const n = doneOf(m); d = d.map((_, i) => Math.floor((n * (i + 1)) / S.today) - Math.floor((n * i) / S.today)) }
-    const diff = doneOf(m) - d.reduce((a, x) => a + x, 0); d[S.today - 1] = Math.max(0, d[S.today - 1] + diff); m._d = d
+    if (!(m.daily && m.daily.length)) { const n = doneOf(m); d = d.map((_?: any, i?: any) => Math.floor((n * (i + 1)) / S.today) - Math.floor((n * i) / S.today)) }
+    const diff = doneOf(m) - d.reduce((a?: any, x?: any) => a + x, 0); d[S.today - 1] = Math.max(0, d[S.today - 1] + diff); m._d = d
   })
-  const calc = (m) => { let c = 0; m.cum = [0, ...m._d.map((x) => (c += x))]; m.tot = Math.max(1, m.tasks.length); m.p = Math.min(1, c / m.tot) }
+  const calc = (m?: any) => { let c = 0; m.cum = [0, ...m._d.map((x?: any) => (c += x))]; m.tot = Math.max(1, m.tasks.length); m.p = Math.min(1, c / m.tot) }
   M.forEach(calc)
-  const stOf = (m) => { const e = S.today / S.days; return m.p >= e + 0.08 ? "ahead" : m.p < e - 0.12 ? "behind" : "on" }
+  const stOf = (m?: any) => { const e = S.today / S.days; return m.p >= e + 0.08 ? "ahead" : m.p < e - 0.12 ? "behind" : "on" }
   const lab = { ahead: T.ahead, behind: T.late, on: T.on }
-  let sel = Math.max(0, M.findIndex((m) => m.id === o.selected)), open = true, adding = -1, mine = 0, dead = false
-  const cb = (name, ...a) => { if (!o.live) return; try { return P.current[name]?.(...a) } catch (e) { console.error(e) } }
+  let sel = Math.max(0, M.findIndex((m?: any) => m.id === o.selected)), open = true, adding = -1, mine = 0, dead = false
+  const cb = (name?: any, ...a: any[]) => { if (!o.live) return; try { return P.current[name]?.(...a) } catch (e) { console.error(e) } }
   sr.innerHTML = `<style>${CSS_TEXT}</style><div class="tpg${o.dark ? " dark" : ""}${o.backdrop ? " demo" : ""}"><main class="app">
  <section class="main"><div class="top"><div><h1>${esc(T.title)}</h1><p class="sum" data-k="sum"></p></div>${o.themeSwitch ? `<button class="thb" data-k="th">${esc(o.dark ? T.light : T.dark)}</button>` : ""}</div>
   <div class="chart" data-k="chart"><svg class="g" data-k="g"></svg><div class="tip" data-k="tip"></div></div></section>
  <aside class="side"><div data-k="mems"></div></aside></main></div>`
-  const q = (k) => sr.querySelector(`[data-k="${k}"]`) as any, root = sr.querySelector(".tpg") as HTMLElement
+  const q = (k?: any) => sr.querySelector(`[data-k="${k}"]`) as any, root = sr.querySelector(".tpg") as HTMLElement
   const g = q("g"), chart = q("chart"), tip = q("tip"), memsEl = q("mems")
   const calm = matchMedia("(prefers-reduced-motion:reduce)").matches
   function sum() {
-    const d = M.reduce((a, m) => a + m.cum[S.today], 0), t = M.reduce((a, m) => a + m.tot, 0), b = M.filter((m) => stOf(m) === "behind").length
+    const d = M.reduce((a?: any, m?: any) => a + m.cum[S.today], 0), t = M.reduce((a?: any, m?: any) => a + m.tot, 0), b = M.filter((m?: any) => stOf(m) === "behind").length
     q("sum").innerHTML = fmt(T.summary, { sprint: esc(S.name), pct: Math.round((d / t) * 100), behind: b ? fmt(T.behind, { n: b }) : "", left: S.days - S.today })
   }
-  let geo = null
+  let geo: any = null
   function draw() {
     const W = chart.clientWidth, H = chart.clientHeight; if (!W || !H) return
-    const L = 34, R = 64, Tp = 14, B = 26, iw = W - L - R, ih = H - Tp - B, x = (d) => L + (d / S.days) * iw, y = (p) => Tp + (1 - p) * ih
+    const L = 34, R = 64, Tp = 14, B = 26, iw = W - L - R, ih = H - Tp - B, x = (d?: any) => L + (d / S.days) * iw, y = (p?: any) => Tp + (1 - p) * ih
     let s = `<defs><linearGradient id="tpg-ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".16"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></linearGradient></defs>`
     for (const p of [0, 0.5, 1]) s += `<line class="gl" x1="${L}" x2="${L + iw}" y1="${y(p)}" y2="${y(p)}"/><text class="ax" x="${L - 10}" y="${y(p) + 4}" text-anchor="end">${p * 100}%</text>`
     for (const d of [1, Math.round(S.days / 2), S.days]) if (Math.abs(d - S.today) > S.days * 0.08) s += `<text class="ax" x="${x(d)}" y="${H - 6}" text-anchor="middle">${esc(fmt(T.day, { n: d }))}</text>`
     s += `<line class="ideal" x1="${x(0)}" y1="${y(0)}" x2="${x(S.days)}" y2="${y(1)}"/><text class="ax" x="${x(S.days)}" y="${y(1) - 8}" text-anchor="end">${esc(T.plan)}</text>`
     s += `<line class="today" x1="${x(S.today)}" x2="${x(S.today)}" y1="${Tp}" y2="${Tp + ih}"/><text class="tl" x="${x(S.today)}" y="${H - 6}" text-anchor="middle">${esc(T.today)}</text>`
-    const path = (m) => {
-      const Pt = m.cum.map((c, i) => [x(i), y(Math.min(1, c / m.tot))]), n = Pt.length; let d = `M${Pt[0][0]} ${Pt[0][1]}`
-      const sl = Pt.map((p, i) => { const a = Pt[Math.max(0, i - 1)], b = Pt[Math.min(n - 1, i + 1)]; let k = (b[1] - a[1]) / (b[0] - a[0] || 1); const l = i > 0 ? p[1] - Pt[i - 1][1] : 0, r = i < n - 1 ? Pt[i + 1][1] - p[1] : 0; if (l * r <= 0 && i > 0 && i < n - 1) k = 0; return k })
+    const path = (m?: any) => {
+      const Pt = m.cum.map((c?: any, i?: any) => [x(i), y(Math.min(1, c / m.tot))]), n = Pt.length; let d = `M${Pt[0][0]} ${Pt[0][1]}`
+      const sl = Pt.map((p?: any, i?: any) => { const a = Pt[Math.max(0, i - 1)], b = Pt[Math.min(n - 1, i + 1)]; let k = (b[1] - a[1]) / (b[0] - a[0] || 1); const l = i > 0 ? p[1] - Pt[i - 1][1] : 0, r = i < n - 1 ? Pt[i + 1][1] - p[1] : 0; if (l * r <= 0 && i > 0 && i < n - 1) k = 0; return k })
       for (let i = 1; i < n; i++) { const a = Pt[i - 1], b = Pt[i], h = (b[0] - a[0]) / 3; d += ` C${a[0] + h} ${a[1] + sl[i - 1] * h} ${b[0] - h} ${b[1] - sl[i] * h} ${b[0]} ${b[1]}` }
       return d
     }
-    const order = M.map((_, i) => i).sort((a, b) => Number(a === sel) - Number(b === sel))
+    const order = M.map((_?: any, i?: any) => i).sort((a?: any, b?: any) => Number(a === sel) - Number(b === sel))
     for (const i of order) { const p = path(M[i]); if (i === sel) s += `<path class="area" d="${p} L${x(S.today)} ${y(0)} L${x(0)} ${y(0)}Z"/>`; s += `<path class="ln${i === sel ? " on" : ""}" data-l="${i}" d="${p}"/><path class="ln hit" data-i="${i}" d="${p}"/>` }
-    const ex = x(S.today), labs = M.map((m, i) => ({ i, y: y(m.p) })).sort((a, b) => a.y - b.y)
+    const ex = x(S.today), labs = M.map((m?: any, i?: any) => ({ i, y: y(m.p) })).sort((a?: any, b?: any) => a.y - b.y)
     for (let k = 1; k < labs.length; k++) { const a = labs[k - 1], b = labs[k], need = a.i === sel || b.i === sel ? 32 : 26; if (b.y - a.y < need) b.y = a.y + need }
     for (const Lb of labs) {
       const m = M[Lb.i], on = Lb.i === sel, sz = on ? 28 : 22
@@ -210,36 +209,36 @@ function mount(sr: ShadowRoot, o, T, P) {
     g.innerHTML = s; geo = { x, y, L, iw }
   }
   function mems() {
-    memsEl.innerHTML = M.map((m, i) => {
+    memsEl.innerHTML = M.map((m?: any, i?: any) => {
       const st = stOf(m), on = i === sel && open
       return `<button class="mem" data-i="${i}" aria-pressed="${i === sel}" aria-expanded="${on}">${avatar(m.avatar, 34)}<span><b>${esc(m.name)}</b><em>${esc(m.role || "")}</em></span><i>${Math.round(m.p * 100)}%<small class="${st}">${esc(lab[st])}</small></i></button>
-<div class="tks${on ? " on" : ""}"><div>${m.tasks.map((t, j) => `<button class="tk ${t.state}" data-i="${i}" data-j="${j}" ${on ? "" : 'tabindex="-1"'}><i>${CK}</i><span>${esc(t.title)}</span></button>`).join("")}${adding === i ? `<form class="addf" data-i="${i}"><input data-k="newt" placeholder="${esc(T.taskName)}" aria-label="${esc(fmt(T.newTask, { name: m.name }))}" maxlength="80" autocomplete="off"><button type="submit">${esc(T.add)}</button></form>` : `<button class="addt" data-i="${i}" ${on ? "" : 'tabindex="-1"'}><i>+</i>${esc(T.addTask)}</button>`}</div></div>`
+<div class="tks${on ? " on" : ""}"><div>${m.tasks.map((t?: any, j?: any) => `<button class="tk ${t.state}" data-i="${i}" data-j="${j}" ${on ? "" : 'tabindex="-1"'}><i>${CK}</i><span>${esc(t.title)}</span></button>`).join("")}${adding === i ? `<form class="addf" data-i="${i}"><input data-k="newt" placeholder="${esc(T.taskName)}" aria-label="${esc(fmt(T.newTask, { name: m.name }))}" maxlength="80" autocomplete="off"><button type="submit">${esc(T.add)}</button></form>` : `<button class="addt" data-i="${i}" ${on ? "" : 'tabindex="-1"'}><i>+</i>${esc(T.addTask)}</button>`}</div></div>`
     }).join("")
     q("newt")?.focus({ preventScroll: true })
   }
   const all = () => { draw(); mems(); sum() }
-  function pick(i, user) { adding = -1; open = user && i === sel ? !open : true; const ch = i !== sel; sel = i; draw(); mems(); if (user && ch) cb("onSelect", o.members[i]) }
-  function cycle(i, j) {
+  function pick(i?: any, user?: any) { adding = -1; open = user && i === sel ? !open : true; const ch = i !== sel; sel = i; draw(); mems(); if (user && ch) cb("onSelect", o.members[i]) }
+  function cycle(i?: any, j?: any) {
     const m = M[i], t = m.tasks[j], was = t.state === "done"
     t.state = t.state === "todo" ? "doing" : t.state === "doing" ? "done" : "todo"
     const now = t.state === "done"; if (was !== now) { m._d[S.today - 1] = Math.max(0, m._d[S.today - 1] + (now ? 1 : -1)); calc(m) }
     all(); cb("onTaskChange", o.members[i], { ...t }, t.state)
   }
-  memsEl.addEventListener("submit", (e) => {
+  memsEl.addEventListener("submit", (e?: any) => {
     e.preventDefault(); mine = Date.now(); const f = e.target, i = +f.dataset.i, v = f.querySelector("input").value.trim(); if (!v) return
     const m = M[i]; m.tasks.push({ id: "n" + Date.now(), title: v, state: "todo" }); calc(m); adding = -1; all(); cb("onAddTask", o.members[i], v)
   })
-  memsEl.addEventListener("keydown", (e) => { if (e.key === "Escape" && adding > -1) { adding = -1; mems() } })
-  memsEl.addEventListener("click", (e) => {
+  memsEl.addEventListener("keydown", (e?: any) => { if (e.key === "Escape" && adding > -1) { adding = -1; mems() } })
+  memsEl.addEventListener("click", (e?: any) => {
     mine = Date.now(); const t = e.target as Element
     if (t.closest(".addf")) return
-    const ad = t.closest(".addt") as HTMLElement; if (ad) { adding = +ad.dataset.i; return mems() }
-    const tk = t.closest(".tk") as HTMLElement; if (tk) return cycle(+tk.dataset.i, +tk.dataset.j)
-    const b = t.closest(".mem") as HTMLElement; if (b) pick(+b.dataset.i, true)
+    const ad: any = t.closest(".addt") as HTMLElement; if (ad) { adding = +ad.dataset.i; return mems() }
+    const tk: any = t.closest(".tk") as HTMLElement; if (tk) return cycle(+tk.dataset.i, +tk.dataset.j)
+    const b: any = t.closest(".mem") as HTMLElement; if (b) pick(+b.dataset.i, true)
   })
-  g.addEventListener("pointerover", (e) => { const t = (e.target as Element).closest("[data-i]") as HTMLElement; g.querySelectorAll(".hov").forEach((x) => x.classList.remove("hov")); if (t && +t.dataset.i !== sel) g.querySelectorAll(`[data-l="${t.dataset.i}"]`).forEach((x) => x.classList.add("hov")) })
-  g.addEventListener("click", (e) => { const t = (e.target as Element).closest("[data-i]") as HTMLElement; if (t) { mine = Date.now(); pick(+t.dataset.i, true) } })
-  chart.addEventListener("pointermove", (e) => {
+  g.addEventListener("pointerover", (e?: any) => { const t: any = (e.target as Element).closest("[data-i]") as HTMLElement; g.querySelectorAll(".hov").forEach((x?: any) => x.classList.remove("hov")); if (t && +t.dataset.i !== sel) g.querySelectorAll(`[data-l="${t.dataset.i}"]`).forEach((x?: any) => x.classList.add("hov")) })
+  g.addEventListener("click", (e?: any) => { const t: any = (e.target as Element).closest("[data-i]") as HTMLElement; if (t) { mine = Date.now(); pick(+t.dataset.i, true) } })
+  chart.addEventListener("pointermove", (e?: any) => {
     if (!geo) return; const r = chart.getBoundingClientRect(), d = Math.round(((e.clientX - r.left - geo.L) / geo.iw) * S.days), cr = q("cr"), dt = q("dt")
     if (d < 0 || d > S.today) { cr.style.opacity = dt.style.opacity = tip.style.opacity = 0; return }
     const m = M[sel], X = geo.x(d), Y = geo.y(Math.min(1, m.cum[d] / m.tot))
@@ -247,11 +246,11 @@ function mount(sr: ShadowRoot, o, T, P) {
     tip.innerHTML = fmt(T.tip, { d, n: m.cum[d], t: m.tot }); tip.style.left = X + "px"; tip.style.top = Y + "px"; tip.style.opacity = 1
   })
   chart.addEventListener("pointerleave", () => { q("cr") && (q("cr").style.opacity = 0); q("dt") && (q("dt").style.opacity = 0); tip.style.opacity = 0 })
-  function setTheme(d, quiet) { root.classList.add("swap"); root.classList.toggle("dark", d); const th = q("th"); if (th) th.textContent = d ? T.light : T.dark; requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove("swap"))); if (!quiet) cb("onThemeChange", d ? "dark" : "light") }
+  function setTheme(d?: any, quiet?: any) { root.classList.add("swap"); root.classList.toggle("dark", d); const th = q("th"); if (th) th.textContent = d ? T.light : T.dark; requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove("swap"))); if (!quiet) cb("onThemeChange", d ? "dark" : "light") }
   q("th")?.addEventListener("click", () => { mine = Date.now(); setTheme(!root.classList.contains("dark")) })
   const ro = new ResizeObserver(() => draw()); ro.observe(chart)
   all()
-  const wait = (ms) => new Promise((r) => { const t = setTimeout(r, ms); timers.push(t) })
+  const wait = (ms?: any) => new Promise((r) => { const t = setTimeout(r, ms); timers.push(t) })
   if (o.autoplay && !calm) (async () => { let k = sel; for (;;) { await wait(2600); if (dead) return; if (Date.now() - mine > o.idle) { k = (k + 1) % M.length; pick(k, false) } } })()
   return { setTheme, touch: () => { mine = Date.now() }, stop: () => { dead = true; timers.forEach(clearTimeout); ro.disconnect() } }
 }

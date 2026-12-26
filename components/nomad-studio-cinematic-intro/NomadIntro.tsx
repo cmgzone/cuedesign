@@ -1,6 +1,6 @@
+"use client";
 // Cue: Nomad Studio Cinematic Intro, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 /**
  * NomadIntro (Nomad Studio Cinematic Intro): a three-stage studio intro on white paper and black ink. 1) a hand-drawn
  * asterisk mark draws itself, 2) a 3D iPod flies in inside a dark room (drag to turn it, press the play glyph on the

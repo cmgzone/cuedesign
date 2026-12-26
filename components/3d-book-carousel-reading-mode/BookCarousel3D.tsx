@@ -1,6 +1,6 @@
+"use client";
 // Cue: 3D Book Carousel Reading Mode, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 
 /**
  * 3D Book Carousel — Personal Curation with Reading Mode

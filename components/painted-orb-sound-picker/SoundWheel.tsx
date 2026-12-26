@@ -1,6 +1,6 @@
+"use client"
 // Cue: Painted Orb Sound Picker, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client"
 /**
  * SoundWheel: a sound picker card for the web (React 18/19 + TypeScript, no dependencies).
  *

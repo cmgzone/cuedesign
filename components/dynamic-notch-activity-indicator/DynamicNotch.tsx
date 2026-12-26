@@ -1,6 +1,6 @@
+"use client";
 // Cue: Dynamic Notch Activity Indicator, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 
 /**
  * Dynamic Notch — Real-Time Agent Activity Indicator

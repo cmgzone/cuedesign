@@ -1,6 +1,6 @@
+"use client";
 // Cue: Minimal AI Dev Workspace, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 
 /**
  * DevAgent Workspace — 5-View SPA (Chat with Reasoning + Repos/Pipelines/History/Docs)

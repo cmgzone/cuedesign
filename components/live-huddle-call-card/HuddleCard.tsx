@@ -1,6 +1,6 @@
+"use client";
 // Cue: Live Huddle Call Card, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 /**
  * HuddleCard — a live group-call ("huddle") card: see who is in the call and who is talking, join with one click,
  *  then mute, turn the camera on, share your screen or leave, all inside the card (React 18/19, no packages).

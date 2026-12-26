@@ -36,7 +36,11 @@ for (const name of readdirSync("components").sort()) {
   if (!info[name]) throw new Error(`${name} is not in the README`);
   const path = `components/${name}/${file}`;
   const code = readFileSync(path, "utf8").replace(/^\uFEFF/, "");
-  if (!code.startsWith("// Cue: ")) writeFileSync(path, `// Cue: ${info[name].title}, ${HOME}\n// Free to use in your products. Please keep this credit, and don't resell the component itself.\n${code}`);
+  // It goes below "use client": the shadcn CLI drops anything above that line.
+  if (!code.includes("// Cue: ")) {
+    if (!/^["']use client["']/.test(code)) throw new Error(`${path} must start with "use client"`);
+    writeFileSync(path, code.replace("\n", `\n// Cue: ${info[name].title}, ${HOME}\n// Free to use in your products. Please keep this credit, and don't resell the component itself.\n`));
+  }
   const dependencies = packages(read(path));
   const devDependencies = dependencies.map((d) => TYPES[d]).filter(Boolean);
   items.push({

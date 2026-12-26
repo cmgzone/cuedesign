@@ -1,6 +1,6 @@
+"use client";
 // Cue: Cell-to-Card Calendar Expansion, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 /**
  * PremiumCalendar (Cell-to-Card Calendar): a month grid where an event cell grows into its detail card (React 18/19, no deps).
  *  - Seven day-tabs (Mon to Sun) switch the month layout; a soft thumb slides under the picked tab.

@@ -1,6 +1,6 @@
+"use client";
 // Cue: Fisheye Chromatic Card Grid, https://cuedesign.space
 // Free to use in your products. Please keep this credit, and don't resell the component itself.
-"use client";
 
 /**
  * Edge Distortion Gallery — Infinite WebGL Card Grid with Fisheye + Chromatic Aberration
