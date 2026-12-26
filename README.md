@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://cuedesign.space"><img src="./assets/cue-mark.png" alt="Cue" width="80" height="80" /></a>
-</p>
-
 <h1 align="center">Cue free components</h1>
 
 <p align="center">75 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
