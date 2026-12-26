@@ -1,6 +1,6 @@
 "use client"
 // Cue: Expandable Product Grid, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * ProductGrid: a calm product grid where the card you pick grows in place (React 18/19 + TypeScript, no dependencies).
  *

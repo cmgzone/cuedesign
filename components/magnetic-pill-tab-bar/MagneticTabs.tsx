@@ -1,6 +1,6 @@
 "use client";
 // Cue: Magnetic Pill Tab Bar, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * MagneticTabs: a nav / tab bar where a soft pill glides to the item under the pointer, stretches a little on the way,
  *  leans a few pixels toward the pointer like a magnet, and plays a short soft "thock" each time it lands on a new item.

@@ -1,6 +1,6 @@
 "use client";
 // Cue: Coupon Wave, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * CouponWave — an order card with a discount code field. When a code works, the Apply button opens into the applied code
  * and a liquid rainbow leaves it, crosses the card and lets it go clean again. React 18/19, no dependencies.

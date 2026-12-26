@@ -1,6 +1,6 @@
 "use client";
 // Cue: CopyPlus Dual Copy Button, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * CopyPlus — a copy button that asks one simple question: copy the text only, or the text and its images (React 18/19, no deps).
  *  Tap the copy icon → a small menu drops down under it: "Text only" (with a preview of the text) and "Text and images"

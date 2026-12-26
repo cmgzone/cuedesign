@@ -1,6 +1,6 @@
 "use client";
 // Cue: Morphing Pop Like Heart, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * LikeHeart — a like button whose heart pops in, squeezing into a drop and back (React 18/19, no deps).
  *  Resting: a grey outline heart. Point at it: a soft pink circle comes in behind it, the heart turns pink and a small

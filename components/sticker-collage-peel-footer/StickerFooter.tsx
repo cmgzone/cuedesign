@@ -1,6 +1,6 @@
 "use client";
 // Cue: Sticker Collage Peel Footer, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * StickerFooter — a scroll-peel footer with a sticker collage (React 18/19, no deps).
  *  Your page (white) covers the first screen. As you scroll, it slides up and uncovers a fixed blue footer

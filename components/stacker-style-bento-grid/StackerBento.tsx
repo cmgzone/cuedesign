@@ -1,6 +1,6 @@
 "use client";
 // Cue: Stacker Style Bento Grid, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 
 import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";

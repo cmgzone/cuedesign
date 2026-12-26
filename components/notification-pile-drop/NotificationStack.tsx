@@ -1,6 +1,6 @@
 "use client"
 // Cue: Notification Pile Drop, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * NotificationStack: your notifications as one pile. Only the newest shows,
  * with the next two peeking out underneath. "Show all" spreads the pile into

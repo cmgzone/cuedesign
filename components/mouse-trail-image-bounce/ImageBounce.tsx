@@ -1,6 +1,6 @@
 "use client";
 // Cue: Mouse-Trail Image Bounce, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * ImageBounce (Mouse-Trail Image Bounce): move the pointer and photos pop out under it, bounce on the floor, tilt and
  * drop away (React 18/19 + TypeScript, no dependencies; Web Animations API).

@@ -1,6 +1,6 @@
 "use client";
 // Cue: Interactive Card Sphere, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * CardSphere — an interactive field of photo cards on a transparent sphere. Each card's edges melt into a soft progressive blur.
  * Drag / flick / scroll (or arrow keys) to turn it; it coasts and settles one big "hero" card at the front.

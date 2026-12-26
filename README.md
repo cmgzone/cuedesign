@@ -266,7 +266,7 @@ You've seen the 77 free ones. There are 400+ pro components at cuedesign.space, 
 MIT + Commons Clause. See [LICENSE](LICENSE).
 
 - **Yes:** use the components for free in any website, app or client project, including ones you sell.
-- **Credit is up to you:** if you feel like it, a link to [cuedesign.space](https://cuedesign.space) is lovely. If not, no problem at all. You can delete the Cue line from the files.
+- **Credit is required:** add a visible link to [cuedesign.space](https://cuedesign.space) in your footer, about page, credits screen or README, and keep the Cue line at the top of each file.
 - **No:** don't sell or redistribute the components themselves, alone or in a kit, library or template pack.
 
 The license covers the component code and prompts only. The avatar at the top of this page and the Cue name and logo are not part of it: © 2026 Alok Srivastava, all rights reserved. Please don't copy, edit or reuse them.

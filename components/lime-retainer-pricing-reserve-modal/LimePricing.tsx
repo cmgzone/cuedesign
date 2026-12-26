@@ -1,6 +1,6 @@
 "use client";
 // Cue: Lime Retainer Pricing & Reserve Modal, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * LimePricing (Lime Retainer Pricing & Reserve Modal): an editorial pricing block with two tabs - a fixed monthly
  * retainer and a custom project with a budget slider, scope chips and a brief - and a reserve modal that drifts in

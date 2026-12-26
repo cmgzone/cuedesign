@@ -1,6 +1,6 @@
 "use client";
 // Cue: Upward Profile Menu, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * ProfileMenu — an account card that opens upward into a menu and a Light / Dark / System switch (React 18/19, no deps).
  *  Click the profile row and the menu melts up out of it like a drop of liquid, then lets go and floats just above; a soft highlight slides from row to row under the

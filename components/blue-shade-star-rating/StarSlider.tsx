@@ -1,6 +1,6 @@
 "use client";
 // Cue: Blue Shade Star Rating, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * StarSlider — a 1–5 star rating bar that fills in shades of blue (React 18/19, no deps).
  *  Tap a star or drag along the bar: the fill follows the pointer smoothly and settles on the nearest star when you let

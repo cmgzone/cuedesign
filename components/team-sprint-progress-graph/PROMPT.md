@@ -70,7 +70,7 @@ One white card. The `#f5f5f7` / black page around it is **only the demo backdrop
 ```tsx
 "use client"
 // Cue: Team Sprint Progress Graph, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * TeamProgress: a sprint progress graph for a team (React 18/19 + TypeScript, no dependencies).
  *

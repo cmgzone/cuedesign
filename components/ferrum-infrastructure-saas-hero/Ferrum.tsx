@@ -1,6 +1,6 @@
 "use client";
 // Cue: Ferrum Infrastructure SaaS Hero, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * Ferrum (Ferrum Infrastructure SaaS Hero): a brushed steel-blue hero with a moving light sweep, a character-blur H1
  * and a soft-grey rounded card that scrolls up over it. The card reveals the intro and mission word by word, holds two

@@ -39,7 +39,7 @@ for (const name of readdirSync("components").sort()) {
   // It goes below "use client": the shadcn CLI drops anything above that line.
   if (!code.includes("// Cue: ")) {
     if (!/^["']use client["']/.test(code)) throw new Error(`${path} must start with "use client"`);
-    writeFileSync(path, code.replace("\n", `\n// Cue: ${info[name].title}, ${HOME}\n// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.\n`));
+    writeFileSync(path, code.replace("\n", `\n// Cue: ${info[name].title}, ${HOME}\n// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.\n`));
   }
   const dependencies = packages(read(path));
   const devDependencies = dependencies.map((d) => TYPES[d]).filter(Boolean);

@@ -1,6 +1,6 @@
 "use client"
 // Cue: Portal Card Flythrough, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * PortalCard: a card that is a window into a 3D world. Behind the glass sits
  * a dusk landscape (sky, sun, stars, five layers of hills and a tree) at real

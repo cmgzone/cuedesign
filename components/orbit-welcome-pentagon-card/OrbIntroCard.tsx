@@ -1,6 +1,6 @@
 "use client";
 // Cue: Orbit Welcome Pentagon Card, https://cuedesign.space
-// Free to use in your products. Credit is welcome, never required. Just don't resell the component itself.
+// Free to use in your products. Credit is required: link to cuedesign.space where people can see it. Don't resell the component itself.
 /**
  * OrbIntroCard — a square welcome card whose five painted orbs fly in and form a pentagon (React 18/19, no packages;
  *  the orbs are one WebGL2 shader).
