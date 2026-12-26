@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * Dynamic Notch — Real-Time Agent Activity Indicator
  *

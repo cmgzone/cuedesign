@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * Add Product Modal — 4-step wizard with draft, image upload, publish.
  *

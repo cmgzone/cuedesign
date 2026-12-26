@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * Edge Distortion Gallery — Infinite WebGL Card Grid with Fisheye + Chromatic Aberration
  * React + TypeScript + Three.js (npm i three @types/three)

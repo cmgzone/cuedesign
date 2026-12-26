@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * DevAgent Workspace — 5-View SPA (Chat with Reasoning + Repos/Pipelines/History/Docs)
  *

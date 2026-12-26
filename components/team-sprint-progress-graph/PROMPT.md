@@ -68,8 +68,8 @@ One white card. The `#f5f5f7` / black page around it is **only the demo backdrop
 ## The complete file: `TeamProgress.tsx`
 
 ```tsx
-"use client"
 // @ts-nocheck: the chart runs as plain DOM code inside its own shadow root (see mount); the props are typed below
+"use client"
 /**
  * TeamProgress: a sprint progress graph for a team (React 18/19 + TypeScript, no dependencies).
  *

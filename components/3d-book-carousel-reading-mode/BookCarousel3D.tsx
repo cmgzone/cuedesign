@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * 3D Book Carousel — Personal Curation with Reading Mode
  *
@@ -254,7 +256,7 @@ export default function BookCarousel3D({
             return (
               <div
                 key={i}
-                ref={(el) => (wrapperRefs.current[i] = el)}
+                ref={(el) => { wrapperRefs.current[i] = el; }}
                 className="bc-wrapper"
                 onClick={() => handleClick(i)}
               >

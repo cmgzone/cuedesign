@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * Cue Benefits Section — Flex-Grow Hover Reveal Cards (blue variant)
  *

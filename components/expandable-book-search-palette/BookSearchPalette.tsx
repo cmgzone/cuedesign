@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * Book Search Palette — Expandable Command Bar with Genre Grid
  *

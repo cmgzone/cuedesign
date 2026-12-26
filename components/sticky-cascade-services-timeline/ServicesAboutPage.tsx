@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * Services Deck (Sticky Cascade) + About Timeline
  *

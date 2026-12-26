@@ -143,7 +143,7 @@ export default function SuggestedEdits({
   const [phase, setPhase] = useState<"read" | "draw" | "ready">(intro ? "read" : "ready"), [shown, setShown] = useState(intro ? 0 : list.length), [still, setStill] = useState(false), [send, setSend] = useState<"" | "busy" | "ok" | "fail">("")
   const [pos, setPos] = useState({ top: 0, left: 16, up: false }), [narrow, setNarrow] = useState(false), [run, setRun] = useState(0)
   const root = useRef<HTMLDivElement>(null), card = useRef<HTMLDivElement>(null), body = useRef<HTMLDivElement>(null), doc = useRef<HTMLElement>(null), pop = useRef<HTMLDivElement | null>(null), spans = useRef(new Map<string, HTMLElement>())
-  const touched = useRef(0), alive = useRef(true), tt = useRef<ReturnType<typeof setTimeout>>(), sw = useRef(false)
+  const touched = useRef(0), alive = useRef(true), tt = useRef<ReturnType<typeof setTimeout> | undefined>(undefined), sw = useRef(false)
   useEffect(() => { alive.current = true; setStill(calm()); return () => { alive.current = false } }, [])
   useEffect(() => {
     if (!loadFont || fontFamily || document.querySelector("link[data-cue-inter],link#cue-inter-45")) return

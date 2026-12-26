@@ -1,5 +1,5 @@
-"use client"
 // @ts-nocheck: the chart runs as plain DOM code inside its own shadow root (see mount); the props are typed below
+"use client"
 /**
  * TeamProgress: a sprint progress graph for a team (React 18/19 + TypeScript, no dependencies).
  *

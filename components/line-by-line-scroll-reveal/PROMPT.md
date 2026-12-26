@@ -253,7 +253,7 @@ export default function LineReveal({
 }
 
 // one paragraph with its caption: measured into lines after mount, played by an IntersectionObserver
-function Reveal(p: Required<Omit<LineRevealProps, "captionColor" | "onReveal" | "onHide" | "loadFont" | "backdrop" | "heroImage" | "className" | "style">> & {
+function Reveal(p: Required<Omit<LineRevealProps, "autoplay" | "frameColor" | "radius" | "captionColor" | "onReveal" | "onHide" | "loadFont" | "backdrop" | "heroImage" | "className" | "style">> & {
   captionColor?: string; onReveal?: () => void; onHide?: () => void; loop?: boolean; holdMs?: number;
 }) {
   const root = useRef<HTMLDivElement>(null);

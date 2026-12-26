@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * SYNT-X 01 — Branded Audio-Visual Player (React + TypeScript)
  *

@@ -1,5 +1,5 @@
-"use client"
 // @ts-nocheck: the fleet runs as plain DOM code inside its own shadow root (see mount); the props are typed below
+"use client"
 /**
  * AgentFleet: a branch tree for a team of AI agents (React 18/19 + TypeScript, no dependencies).
  *

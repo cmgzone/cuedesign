@@ -1,0 +1,1249 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "cue",
+  "homepage": "https://cuedesign.space",
+  "items": [
+    {
+      "name": "3d-book-carousel-reading-mode",
+      "type": "registry:component",
+      "title": "3D Book Carousel Reading Mode",
+      "description": "A perspective-driven CSS 3D shelf of books that morphs spines into covers as you scroll, opening into a two-phase rise-and-swing reading spread.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "files": [
+        {
+          "path": "components/3d-book-carousel-reading-mode/BookCarousel3D.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "3d-envelope-stamp-collector",
+      "type": "registry:component",
+      "title": "3D Envelope Stamp Collector",
+      "description": "Two tilted envelopes with opening doors, physics-arc stamp card flight, swap mechanics, and per-envelope color and texture controls.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "files": [
+        {
+          "path": "components/3d-envelope-stamp-collector/EnvelopeStamps.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "add-product-wizard-modal",
+      "type": "registry:component",
+      "title": "Add Product Wizard Modal",
+      "description": "A 4-step product-creation modal with drafts, drag-drop image upload, toggle settings, and an animated success screen.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "forms-inputs"
+      ],
+      "files": [
+        {
+          "path": "components/add-product-wizard-modal/AddProductModal.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "agent-budget",
+      "type": "registry:component",
+      "title": "Agent Budget",
+      "description": "A small card that shows what each AI model has spent. Drag the line to change the limit, and the agent stops and asks before it goes over.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "components/agent-budget/AgentBudget.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "agentfleet-branch-tree",
+      "type": "registry:component",
+      "title": "AgentFleet Branch Tree",
+      "description": "A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "components/agentfleet-branch-tree/AgentFleet.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ai-email-edit-review",
+      "type": "registry:component",
+      "title": "AI Email Edit Review",
+      "description": "An email draft window where AI-suggested phrase edits can be accepted or rejected inline with animated diffs and undo.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "components/ai-email-edit-review/SuggestedEdits.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "arc-fan-card-stack",
+      "type": "registry:component",
+      "title": "Arc Fan Card Stack",
+      "description": "A stacked deck of picture cards that fans into an arc on hover or focus, with clickable lift and numbered labels.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "gallery-images"
+      ],
+      "files": [
+        {
+          "path": "components/arc-fan-card-stack/ArcFan.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ascii-wordmark-footer-ripple",
+      "type": "registry:component",
+      "title": "Ascii Wordmark Footer Ripple",
+      "description": "A footer with a full-width ASCII wordmark that scrambles on hover and ripples a blue theme-switch wave through its characters.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "components/ascii-wordmark-footer-ripple/AsciiFooter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "bell-notification-panel",
+      "type": "registry:component",
+      "title": "Bell Notification Panel",
+      "description": "A header bell with a sliding-tab panel for approving, declining, replying to, or opening notifications inline.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "notifications-feedback"
+      ],
+      "files": [
+        {
+          "path": "components/bell-notification-panel/NotificationCenter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "blue-shade-star-rating",
+      "type": "registry:component",
+      "title": "Blue Shade Star Rating",
+      "description": "A draggable 1-5 star rating bar whose fill gradient deepens from pale to royal blue as value increases, with spring-popping stars.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "forms-inputs"
+      ],
+      "files": [
+        {
+          "path": "components/blue-shade-star-rating/StarSlider.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cd-peek-music-card",
+      "type": "registry:component",
+      "title": "CD Peek Music Card",
+      "description": "A white music card with a vinyl-like CD peeking from the top that spins, blurs with motion and expands into a full-card player on tap.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "cards-widgets"
+      ],
+      "files": [
+        {
+          "path": "components/cd-peek-music-card/CdPlayer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cell-to-card-calendar-expansion",
+      "type": "registry:component",
+      "title": "Cell-to-Card Calendar Expansion",
+      "description": "A themeable weekly calendar grid where clicking an event cell performs a FLIP animation into a centered detail card with backdrop blur.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "cards-widgets"
+      ],
+      "files": [
+        {
+          "path": "components/cell-to-card-calendar-expansion/PremiumCalendar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "chained-spring-arc-carousel",
+      "type": "registry:component",
+      "title": "Chained Spring Arc Carousel",
+      "description": "A 10-card fanned wheel carousel where scroll input triggers a chained spring ripple, propagating tension outward from the leading card like a plucked string.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "sliders-marquees"
+      ],
+      "files": [
+        {
+          "path": "components/chained-spring-arc-carousel/ArcCarousel.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cloth-card",
+      "type": "registry:component",
+      "title": "Cloth Card",
+      "description": "Description: This is a picture printed on a piece of woven cloth that hangs from two pins. It runs a real cloth simulation:  The cloth sags between the pins and sways in a soft wind. It ripples when the mouse sweeps across it. You can grab it and drag to stretch it. Tap it and the pins let go. The cloth falls away and the next picture drops in on new pins.  The fabric has a fine plain weave and a soft sheen that catches the light on the folds.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "components/cloth-card/ClothCard.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cloud-voice-orb",
+      "type": "registry:component",
+      "title": "Cloud Voice Orb",
+      "description": "A talk-to-AI voice card with a soft blue orb that has white clouds slowly flowing inside it. Tap Talk and it splits into Mute, Pause and End. The orb swells with your voice while listening, swirls while thinking and turns lavender while speaking. You can drive the state and loudness from your app.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "components/cloud-voice-orb/VoiceOrb.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cohort-retention-chart",
+      "type": "registry:component",
+      "title": "Cohort Retention Chart",
+      "description": "An interactive cohort retention chart pairing a triangular heatmap grid with an above-grid curve, narrating insights through a dynamic headline.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "dashboards-apps"
+      ],
+      "files": [
+        {
+          "path": "components/cohort-retention-chart/CohortRetention.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "collapsing-cards-accordion",
+      "type": "registry:component",
+      "title": "Collapsing Cards Accordion",
+      "description": "A five-image horizontal accordion where hovering a card expands it with smooth flex transitions while others collapse to vertical wordmarks.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "gallery-images"
+      ],
+      "files": [
+        {
+          "path": "components/collapsing-cards-accordion/CollapsingCards.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "copyplus-dual-copy-button",
+      "type": "registry:component",
+      "title": "CopyPlus Dual Copy Button",
+      "description": "A pixel-precise copy button with a dropdown for copying text only or text plus images, featuring an animated check state and swapping timestamp note.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "buttons"
+      ],
+      "files": [
+        {
+          "path": "components/copyplus-dual-copy-button/CopyPlus.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "coupon-wave",
+      "type": "registry:component",
+      "title": "Coupon Wave",
+      "description": "An order card with a discount code field that sends a liquid rainbow ripple across the card when the code is applied, in light and dark themes.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "commerce-payments"
+      ],
+      "files": [
+        {
+          "path": "components/coupon-wave/CouponWave.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "diagonal-field-journal-scroll",
+      "type": "registry:component",
+      "title": "Diagonal Field Journal Scroll",
+      "description": "A pinned diagonal scroll through three vintage postage stamps, with a self-inking dotted trail and handwritten labels appearing like field notes.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "scroll-animations"
+      ],
+      "files": [
+        {
+          "path": "components/diagonal-field-journal-scroll/FieldJournal.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dot-matrix-cascade-typography",
+      "type": "registry:component",
+      "title": "Dot-Matrix Cascade Typography",
+      "description": "A canvas-based engine converts typed text into scanline dot arrays that cascade outward from a central axis with wave-eased timing and drifting hue color.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "text-animations"
+      ],
+      "files": [
+        {
+          "path": "components/dot-matrix-cascade-typography/DotCascade.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dot-matrix-charm-reveal",
+      "type": "registry:component",
+      "title": "Dot Matrix Charm Reveal",
+      "description": "A full-screen hero where a glowing digit-matrix dissolves into a physically simulated 3D charm on a swinging chain.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "hero-sections"
+      ],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "components/dot-matrix-charm-reveal/DotMatrixReveal.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "drip-share",
+      "type": "registry:component",
+      "title": "Drip Share",
+      "description": "A photo that melts at its edge into liquid share drops for WhatsApp, Gmail, X, Telegram and copy, in light and dark themes.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "gallery-images"
+      ],
+      "files": [
+        {
+          "path": "components/drip-share/DripShare.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dynamic-island-feedback-notch",
+      "type": "registry:component",
+      "title": "Dynamic Island Feedback Notch",
+      "description": "A header-mounted notch that drops down, expands into a hoverable emoji poll, then slides away after submission with mode and theme switching.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "forms-inputs"
+      ],
+      "files": [
+        {
+          "path": "components/dynamic-island-feedback-notch/DynamicNotchPoll.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dynamic-notch-activity-indicator",
+      "type": "registry:component",
+      "title": "Dynamic Notch Activity Indicator",
+      "description": "A macOS-style notch that morphs width and accent color to visualize live agent states like reading, writing, and running commands.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "components/dynamic-notch-activity-indicator/DynamicNotch.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "expandable-book-search-palette",
+      "type": "registry:component",
+      "title": "Expandable Book Search Palette",
+      "description": "An expandable search bar that reveals a filterable genre grid via a grid-rows accordion trick, styled with clean editorial typography.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "forms-inputs"
+      ],
+      "files": [
+        {
+          "path": "components/expandable-book-search-palette/BookSearchPalette.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "expandable-product-grid",
+      "type": "registry:component",
+      "title": "Expandable Product Grid",
+      "description": "A calm, filterable product grid where the selected card expands in place to reveal details, with light and dark theme support.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "commerce-payments"
+      ],
+      "files": [
+        {
+          "path": "components/expandable-product-grid/ProductGrid.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "expanding-pill-navbar-system",
+      "type": "registry:component",
+      "title": "Expanding Pill Navbar System",
+      "description": "A top-center capsule navbar that expands into a menu panel with theme switching, a live clock, and a background demo toggle.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "components/expanding-pill-navbar-system/PillNav.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "expressive-mail-empty-states",
+      "type": "registry:component",
+      "title": "Expressive Mail Empty States",
+      "description": "A mail app's empty and full folder screens come alive with an animated envelope, storage meter, and blur transitions between states.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "dashboards-apps"
+      ],
+      "files": [
+        {
+          "path": "components/expressive-mail-empty-states/MailEmptyScreen.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "faq-card-with-contact",
+      "type": "registry:component",
+      "title": "FAQ Card With Contact",
+      "description": "A white FAQ card pairing a heading and blue contact button with numbered questions that expand into smoothly animated answers.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "landing-sections"
+      ],
+      "files": [
+        {
+          "path": "components/faq-card-with-contact/FAQGuide.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ferrum-infrastructure-saas-hero",
+      "type": "registry:component",
+      "title": "Ferrum Infrastructure SaaS Hero",
+      "description": "A fixed brushed-steel hero with a scrollable grey card that reveals word-by-word, anchored by character-blur H1 animation and a 4-column stat strip.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "hero-sections"
+      ],
+      "files": [
+        {
+          "path": "components/ferrum-infrastructure-saas-hero/Ferrum.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fisheye-chromatic-card-grid",
+      "type": "registry:component",
+      "title": "Fisheye Chromatic Card Grid",
+      "description": "An infinitely wrapping draggable 5×5 grid of image cards rendered in Three.js with a custom shader that bulges edges and splits RGB channels.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "components/fisheye-chromatic-card-grid/EdgeDistortionGallery.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "flex-grow-benefits-reveal",
+      "type": "registry:component",
+      "title": "Flex-Grow Benefits Reveal",
+      "description": "A four-card benefits row where hovering expands a card via flex-grow and cross-fades from a mosaic closed state to a detailed opened pane.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "landing-sections"
+      ],
+      "files": [
+        {
+          "path": "components/flex-grow-benefits-reveal/CueBenefits.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "glassbutterfly-interactive-sculpture",
+      "type": "registry:component",
+      "title": "GlassButterfly Interactive Sculpture",
+      "description": "A physically-rendered 3D glass butterfly with flapping wings that floats, turns, and reacts to mouse or touch input.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "components/glassbutterfly-interactive-sculpture/GlassButterfly.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "glossy-slider-call-button",
+      "type": "registry:component",
+      "title": "Glossy Slider Call Button",
+      "description": "A dark pill button whose acid-green slider expands on hover, swapping a dotted arrow icon for a phone icon while the label fades away.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "buttons"
+      ],
+      "files": [
+        {
+          "path": "components/glossy-slider-call-button/BookCallButton.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "gradient-ring-profile-dropdown",
+      "type": "registry:component",
+      "title": "Gradient-Ring Profile Dropdown",
+      "description": "A hover-triggered profile dropdown with a gradient-ring avatar, staggered menu item slide-ins, a PRO badge, and a springy dark-mode toggle.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "components/gradient-ring-profile-dropdown/ProfileDropdown.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "helix-ribbon-portfolio-scroll",
+      "type": "registry:component",
+      "title": "Helix Ribbon Portfolio Scroll",
+      "description": "A looping 3D ribbon of poster cards threads through giant background typography, flowing on scroll or drag with a toggle to double-roller mode.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "components/helix-ribbon-portfolio-scroll/HelixRibbon.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "interactive-card-sphere",
+      "type": "registry:component",
+      "title": "Interactive Card Sphere",
+      "description": "A draggable, flickable sphere of flat SVG/HTML cards that coasts to a stop with one hero card centered, no photos or gradients.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "files": [
+        {
+          "path": "components/interactive-card-sphere/CardSphere.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "layer-context-menu-preview",
+      "type": "registry:component",
+      "title": "Layer Context Menu Preview",
+      "description": "A dark right-click layer menu with animated tabs, sliding row highlight, and a live looping preview card for each action.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "components/layer-context-menu-preview/LayerMenu.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "lime-retainer-pricing-reserve-modal",
+      "type": "registry:component",
+      "title": "Lime Retainer Pricing & Reserve Modal",
+      "description": "A two-tab retainer pricing block with a budget slider, chip selectors, and a drift-rotate modal entrance that feels alive without being fidgety.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "pricing"
+      ],
+      "files": [
+        {
+          "path": "components/lime-retainer-pricing-reserve-modal/LimePricing.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "line-by-line-scroll-reveal",
+      "type": "registry:component",
+      "title": "Line-By-Line Scroll Reveal",
+      "description": "A paragraph that splits into lines and rises into view on scroll, tinting into color with a staggered caption fade, reversible on scroll-up.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "text-animations"
+      ],
+      "files": [
+        {
+          "path": "components/line-by-line-scroll-reveal/LineReveal.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "live-huddle-call-card",
+      "type": "registry:component",
+      "title": "Live Huddle Call Card",
+      "description": "A live group-call card showing talking avatars that splits its Join button into mic, camera, share, and leave controls.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "cards-widgets"
+      ],
+      "files": [
+        {
+          "path": "components/live-huddle-call-card/HuddleCard.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "magnetic-pill-tab-bar",
+      "type": "registry:component",
+      "title": "Magnetic Pill Tab Bar",
+      "description": "A tab bar where a soft pill glides magnetically to the hovered item with springy edges and a short click sound.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "components/magnetic-pill-tab-bar/MagneticTabs.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "minimal-ai-dev-workspace",
+      "type": "registry:component",
+      "title": "Minimal AI Dev Workspace",
+      "description": "A clean, off-white developer copilot workspace with sidebar navigation, chat history, and a code-aware chat input box.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "components/minimal-ai-dev-workspace/DevAgentWorkspace.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "morphing-blob-testimonial-cards",
+      "type": "registry:component",
+      "title": "Morphing Blob Testimonial Cards",
+      "description": "A horizontal testimonial card row where each card reveals an organic, breathing gradient blob on hover, with live color-theme and light/dark toggles.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "landing-sections"
+      ],
+      "files": [
+        {
+          "path": "components/morphing-blob-testimonial-cards/BlobCards.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "morphing-pop-like-heart",
+      "type": "registry:component",
+      "title": "Morphing Pop Like Heart",
+      "description": "A like button whose heart outline fills and morphs through a frame-accurate pop animation with a pink hover halo and tooltip.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "buttons"
+      ],
+      "files": [
+        {
+          "path": "components/morphing-pop-like-heart/LikeHeart.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "motionflow-feature-grid-showcase",
+      "type": "registry:component",
+      "title": "MotionFlow Feature Grid Showcase",
+      "description": "A three-card feature grid with masked split-line headline reveal, staggered fade-ups, and live animated UI mockups per card.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "landing-sections"
+      ],
+      "files": [
+        {
+          "path": "components/motionflow-feature-grid-showcase/MotionFlowFeatures.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "mouse-trail-image-bounce",
+      "type": "registry:component",
+      "title": "Mouse-Trail Image Bounce",
+      "description": "Photos spawn and launch under the moving pointer, bounce once on the floor, tilt and drop away over centered text.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "hover-cursor"
+      ],
+      "files": [
+        {
+          "path": "components/mouse-trail-image-bounce/ImageBounce.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "nomad-studio-cinematic-intro",
+      "type": "registry:component",
+      "title": "Nomad Studio Cinematic Intro",
+      "description": "A three-stage cinematic intro—hand-drawn mark, draggable 3D iPod, and 3D camera handoff—dissolving into an infinite draggable grid of looping film tiles.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "components/nomad-studio-cinematic-intro/NomadIntro.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "notification-pile-drop",
+      "type": "registry:component",
+      "title": "Notification Pile Drop",
+      "description": "A folded stack of notification cards that drops open into a sequenced, bouncy list with edge blur and a collapsible toggle.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "notifications-feedback"
+      ],
+      "files": [
+        {
+          "path": "components/notification-pile-drop/NotificationStack.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "orbit-welcome-pentagon-card",
+      "type": "registry:component",
+      "title": "Orbit Welcome Pentagon Card",
+      "description": "A square welcome card where five painted orbs fly in, ride a circle, spiral into a pentagon, then reveal a get-started prompt.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "sign-up-waitlist"
+      ],
+      "files": [
+        {
+          "path": "components/orbit-welcome-pentagon-card/OrbIntroCard.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "painted-orb-sound-picker",
+      "type": "registry:component",
+      "title": "Painted Orb Sound Picker",
+      "description": "A card pairing a shader-painted orb with an arced, scrollable list of sound names that play on selection or click.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "cards-widgets"
+      ],
+      "files": [
+        {
+          "path": "components/painted-orb-sound-picker/SoundWheel.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "paper-fold-showcase",
+      "type": "registry:component",
+      "title": "Paper Fold Showcase",
+      "description": "A single-poster editorial gallery where clicking triggers a diagonal cloth-physics paper fold rendered via custom shader, revealing the next chapter.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "components/paper-fold-showcase/PaperFold.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "phantom-infinite-gallery",
+      "type": "registry:component",
+      "title": "Phantom Infinite Gallery",
+      "description": "An infinite draggable/throwable image grid with cursor spotlight, 3D arc tilt, and a typewriter-caption focus mode on click.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "gallery-images"
+      ],
+      "files": [
+        {
+          "path": "components/phantom-infinite-gallery/PhantomGallery.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "phone-shaped-magazine-reader",
+      "type": "registry:component",
+      "title": "Phone-Shaped Magazine Reader",
+      "description": "A phone-sized scrollable reading experience with cover, article view, parallax photos and a pull-to-reveal next-article transition.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "full-pages"
+      ],
+      "files": [
+        {
+          "path": "components/phone-shaped-magazine-reader/EditorialReader.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pill-hover-lightbox",
+      "type": "registry:component",
+      "title": "Pill Hover Lightbox",
+      "description": "An image card that reveals a glass pill toolbar on hover and expands into a full-screen zoomable, draggable viewer on click.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "gallery-images"
+      ],
+      "files": [
+        {
+          "path": "components/pill-hover-lightbox/ImageLightbox.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "portal-card-flythrough",
+      "type": "registry:component",
+      "title": "Portal Card Flythrough",
+      "description": "A glass card revealing a layered 3D dusk world that turns toward the cursor and flies through on click into an immersive look-around scene.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "3d-webgl"
+      ],
+      "dependencies": [
+        "three"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "components/portal-card-flythrough/PortalCard.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "radial-wave-day-night-cta",
+      "type": "registry:component",
+      "title": "Radial Wave Day/Night CTA",
+      "description": "A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "buttons"
+      ],
+      "files": [
+        {
+          "path": "components/radial-wave-day-night-cta/RadialCta.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "scrollspy-line-navigation",
+      "type": "registry:component",
+      "title": "Scrollspy Line Navigation",
+      "description": "A fixed left-side nav of expanding line indicators that track scroll position and trigger custom eased smooth-scrolling to blog sections.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "components/scrollspy-line-navigation/ScrollSpyBlog.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "setupzoom-onboarding-flow",
+      "type": "registry:component",
+      "title": "SetupZoom Onboarding Flow",
+      "description": "A multi-step onboarding card that visually zooms into a live inbox mockup to preview each setup answer, with light and dark themes.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "sign-up-waitlist"
+      ],
+      "files": [
+        {
+          "path": "components/setupzoom-onboarding-flow/SetupZoom.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "shopmenu-header-with-cart",
+      "type": "registry:component",
+      "title": "ShopMenu Header With Cart",
+      "description": "A 42px shop navbar with three menu styles, an animated add-to-cart flight, and a full checkout flow in light and dark themes.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "components/shopmenu-header-with-cart/ShopMenu.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sitefill-brand-autofill-card",
+      "type": "registry:component",
+      "title": "SiteFill Brand Autofill Card",
+      "description": "A white form card that scrapes a pasted website and fills brand fields one by one with shimmering, pixel-decoding text reveals.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "forms-inputs"
+      ],
+      "files": [
+        {
+          "path": "components/sitefill-brand-autofill-card/SiteFill.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sketch-to-photo-reveal-slider",
+      "type": "registry:component",
+      "title": "Sketch-To-Photo Reveal Slider",
+      "description": "A draggable before/after image slider where a hand-drawn pencil sketch morphs into the finished photo along a springy, bending divider line.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "gallery-images"
+      ],
+      "files": [
+        {
+          "path": "components/sketch-to-photo-reveal-slider/SketchSlider.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "split-panel-image-synced-faq-features",
+      "type": "registry:component",
+      "title": "Split Panel Image-Synced FAQ/Features",
+      "description": "A two-panel FAQ accordion where opening a question cross-fades a de-blurring poster-style image on the right using pure CSS grid-row transitions.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "landing-sections"
+      ],
+      "files": [
+        {
+          "path": "components/split-panel-image-synced-faq-features/FaqAccordion.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "stacked-deck-scroll-reveal",
+      "type": "registry:component",
+      "title": "Stacked Deck Scroll Reveal",
+      "description": "A pinned scroll sequence where staggered cards stack, then fly out one by one to reveal an editorial case-study deck.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "scroll-animations"
+      ],
+      "dependencies": [
+        "gsap",
+        "lenis"
+      ],
+      "files": [
+        {
+          "path": "components/stacked-deck-scroll-reveal/StackScroll.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "stacker-style-bento-grid",
+      "type": "registry:component",
+      "title": "Stacker Style Bento Grid",
+      "description": "A white-page features section with a masked headline reveal and a 3/2/2/3 bento grid of animated flowchart, profile, and network cards.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "landing-sections"
+      ],
+      "dependencies": [
+        "gsap"
+      ],
+      "files": [
+        {
+          "path": "components/stacker-style-bento-grid/StackerBento.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sticker-collage-peel-footer",
+      "type": "registry:component",
+      "title": "Sticker Collage Peel Footer",
+      "description": "A fixed blue footer with hand-drawn CSS stickers and a giant springy letter-pop wordmark is revealed as the main content peels upward on scroll.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "landing-sections"
+      ],
+      "files": [
+        {
+          "path": "components/sticker-collage-peel-footer/StickerFooter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "sticky-cascade-services-timeline",
+      "type": "registry:component",
+      "title": "Sticky Cascade Services & Timeline",
+      "description": "A sticky-cascade services deck with file-folder tab cards paired with a blur-reveal about section and scroll-drawn timeline.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "landing-sections"
+      ],
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "components/sticky-cascade-services-timeline/ServicesAboutPage.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "synt-x-hardware-media-player",
+      "type": "registry:component",
+      "title": "Synt-X Hardware Media Player",
+      "description": "A pixel-perfect, physical-feeling audio-visual player device with debossed branding, dot-matrix grille, hardware buttons, and cursor-driven 3D tilt.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "video-audio"
+      ],
+      "files": [
+        {
+          "path": "components/synt-x-hardware-media-player/SyntXPlayer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "team-sprint-progress-graph",
+      "type": "registry:component",
+      "title": "Team Sprint Progress Graph",
+      "description": "A card showing per-person sprint progress lines with avatar endpoints, task lists, and add/toggle task controls in light or dark mode.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "dashboards-apps"
+      ],
+      "files": [
+        {
+          "path": "components/team-sprint-progress-graph/TeamProgress.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "thinking-bot",
+      "type": "registry:component",
+      "title": "Thinking Bot",
+      "description": "An AI \"working…\" indicator with a tiny bot hiding in it. Three dots pulse next to a label like \"Thinking\", with a darker band gliding through its letters. When the agent moves to its next step, the label rolls to the new word (Reading, Searching, Writing) and a small bot pops out of the middle dot to act it out:  Thinking: a light bulb pops on above its head. Reading: it puts on round glasses. Searching: it holds up a magnifier. Writing: it wears a tilted scholar cap.  Then it hops back into the dot. Hover the dots and it peeks out with a random face: wink, happy, squint or surprised. You can drive it from your agent's real steps.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "components/thinking-bot/ThinkingBot.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tilt-stack-drop-cards",
+      "type": "registry:component",
+      "title": "Tilt Stack Drop Cards",
+      "description": "Seven portrait cards stacked with alternating tilts cycle forward via a downward drop-and-tumble, looping seamlessly with a teleport-reset trick.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "sliders-marquees"
+      ],
+      "files": [
+        {
+          "path": "components/tilt-stack-drop-cards/TiltDrop.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "upward-profile-menu",
+      "type": "registry:component",
+      "title": "Upward Profile Menu",
+      "description": "An account card in a sidebar that expands upward into a grouped menu with a sliding hover highlight and a light/dark/system theme switch.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "navigation"
+      ],
+      "files": [
+        {
+          "path": "components/upward-profile-menu/ProfileMenu.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "voice-wired-day-planner-card",
+      "type": "registry:component",
+      "title": "Voice-Wired Day Planner Card",
+      "description": "A filterable daily timeline card with completed/active/faded states, a dashed connector line, a voice-note waveform player, and a fully functional calendar modal.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "cards-widgets"
+      ],
+      "files": [
+        {
+          "path": "components/voice-wired-day-planner-card/DayPlanner.tsx",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}

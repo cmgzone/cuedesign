@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * Dynamic Notch Poll — Header-Dropped Feedback Bubble with V1/V2 Modes + Dark
  *
