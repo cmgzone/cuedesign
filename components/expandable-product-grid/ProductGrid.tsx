@@ -96,7 +96,7 @@ export type ProductGridProps = {
 }
 
 /* ---- DEMO CONTENT: replace all of it. The photos are demo images only, see the note at the top. ---- */
-const DEMO_PHOTOS = "https://pub-bffac370ca114a6f873486297600ac6f.r2.dev/demo/shop-the-look/v2/"
+const DEMO_PHOTOS = "https://cdn.jsdelivr.net/gh/madewithcue/cuedesign@main/components/expandable-product-grid/images/"
 const ITEMS: GridItem[] = [
   { id: "bag", name: "Tall Leather Tote", category: "Accessories", price: 220, note: "One hide, two handles, no lining. It gets darker where you hold it.", image: DEMO_PHOTOS + "bag.webp", small: 0.46, big: 0.8, darkFilter: "brightness(1.3)" },
   { id: "look", name: "The Whole Look", category: "Clothes", price: 525, note: "All four pieces together, for the days you do not want to think.", image: DEMO_PHOTOS + "model.webp", alt: "Man in a bucket hat, white tee and linen trousers, holding a leather tote", tall: true, small: 0.72, big: 0.88 },
