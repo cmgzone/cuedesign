@@ -52,6 +52,22 @@
       ]
     },
     {
+      "name": "agent-answer-cards",
+      "type": "registry:component",
+      "title": "Agent Answer Cards",
+      "description": "An AI chat answer with a thinking mark, a verified tick and photo cards whose details come in on hover, plus a list with a gliding photo peek.",
+      "author": "Cue <https://cuedesign.space>",
+      "categories": [
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "components/agent-answer-cards/AgentAnswerCards.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "agent-budget",
       "type": "registry:component",
       "title": "Agent Budget",

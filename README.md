@@ -4,11 +4,11 @@
 
 <h1 align="center">Cue free components</h1>
 
-<p align="center">77 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
+<p align="center">78 free UI components for React and the web. Each one comes with its code and the AI prompt to rebuild it.</p>
 
 <p align="center">
   <img alt="License: MIT + Commons Clause" src="https://img.shields.io/badge/license-MIT%20%2B%20Commons%20Clause-000000?style=flat-square" />
-  <img alt="Components" src="https://img.shields.io/badge/components-77-000000?style=flat-square" />
+  <img alt="Components" src="https://img.shields.io/badge/components-78-000000?style=flat-square" />
   <img alt="React 18/19" src="https://img.shields.io/badge/React-18%20%7C%2019-000000?style=flat-square" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-ready-000000?style=flat-square" />
 </p>
@@ -60,6 +60,7 @@ The latest free components, newest first.
 
 | Preview | Component | Added |
 |---|---|---|
+| <img src="components/agent-answer-cards/preview.jpg" width="240" /> | **[Agent Answer Cards](components/agent-answer-cards)**<br>An AI chat answer with a thinking mark, a verified tick and photo cards whose details come in on hover, plus a list with a gliding photo peek. | 2026-12-29 |
 | <img src="components/agent-budget/preview.jpg" width="240" /> | **[Agent Budget](components/agent-budget)**<br>A small card that shows what each AI model has spent. Drag the line to change the limit, and the agent stops and asks before it goes over. | 2026-12-26 |
 | <img src="components/radial-wave-day-night-cta/preview.jpg" width="240" /> | **[Radial Wave Day/Night CTA](components/radial-wave-day-night-cta)**<br>A button that sends a ring of colour across the page and turns it from light to dark, with letters that ripple to invite the press. | 2026-12-26 |
 | <img src="components/drip-share/preview.jpg" width="240" /> | **[Drip Share](components/drip-share)**<br>A photo that melts at its edge into liquid share drops for WhatsApp, Gmail, X, Telegram and copy, in light and dark themes. | 2026-12-26 |
@@ -67,7 +68,6 @@ The latest free components, newest first.
 | <img src="components/agentfleet-branch-tree/preview.jpg" width="240" /> | **[AgentFleet Branch Tree](components/agentfleet-branch-tree)**<br>A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation. | 2026-12-25 |
 | <img src="components/team-sprint-progress-graph/preview.jpg" width="240" /> | **[Team Sprint Progress Graph](components/team-sprint-progress-graph)**<br>A card showing per-person sprint progress lines with avatar endpoints, task lists, and add/toggle task controls in light or dark mode. | 2026-12-25 |
 | <img src="components/ai-email-edit-review/preview.jpg" width="240" /> | **[AI Email Edit Review](components/ai-email-edit-review)**<br>An email draft window where AI-suggested phrase edits can be accepted or rejected inline with animated diffs and undo. | 2026-12-24 |
-| <img src="components/bell-notification-panel/preview.jpg" width="240" /> | **[Bell Notification Panel](components/bell-notification-panel)**<br>A header bell with a sliding-tab panel for approving, declining, replying to, or opening notifications inline. | 2026-12-24 |
 
 ## Components
 
@@ -118,6 +118,7 @@ By category, newest first.
 
 | Preview | Component | Stack |
 |---|---|---|
+| <img src="components/agent-answer-cards/preview.jpg" width="200" /> | **[Agent Answer Cards](components/agent-answer-cards)**<br>An AI chat answer with a thinking mark, a verified tick and photo cards whose details come in on hover, plus a list with a gliding photo peek.<br>`npx shadcn@latest add madewithcue/cuedesign/agent-answer-cards` | React, TypeScript |
 | <img src="components/agent-budget/preview.jpg" width="200" /> | **[Agent Budget](components/agent-budget)**<br>A small card that shows what each AI model has spent. Drag the line to change the limit, and the agent stops and asks before it goes over.<br>`npx shadcn@latest add madewithcue/cuedesign/agent-budget` | React, TypeScript, Canvas |
 | <img src="components/agentfleet-branch-tree/preview.jpg" width="200" /> | **[AgentFleet Branch Tree](components/agentfleet-branch-tree)**<br>A draggable branch-tree visualization of an AI agent fleet with live spend, model logos, approvals, and run simulation.<br>`npx shadcn@latest add madewithcue/cuedesign/agentfleet-branch-tree` | React, TypeScript |
 | <img src="components/ai-email-edit-review/preview.jpg" width="200" /> | **[AI Email Edit Review](components/ai-email-edit-review)**<br>An email draft window where AI-suggested phrase edits can be accepted or rejected inline with animated diffs and undo.<br>`npx shadcn@latest add madewithcue/cuedesign/ai-email-edit-review` | React, TypeScript |
